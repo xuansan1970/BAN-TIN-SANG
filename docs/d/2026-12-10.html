@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BẢN TIN HẰNG NGÀY · 10/12/2026</title>
+<meta name="description" content="Bản tin tổng hợp Thứ Năm, 10/12/2026 — 50 tin chọn lọc từ hơn 40 nguồn báo chính thống.">
+<meta name="theme-color" content="#080b14">
+<meta property="og:title" content="BẢN TIN HẰNG NGÀY · 10/12/2026">
+<meta property="og:description" content="50 tin chọn lọc sáng Thứ Năm, 10/12/2026">
+<meta property="og:type" content="website">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.png">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#080b14; --surface:#11162a; --surface2:#1a2138; --line:#252d47;
+  --text:#f1f5f9; --muted:#94a3b8; --faint:#64748b;
+  --brand:#4f8cff; --brand2:#a78bfa;
+  --shadow:0 10px 30px rgba(0,0,0,.45);
+  --radius:16px;
+  --font:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif;
+}
+html[data-theme=light]{
+  --bg:#f6f7fb; --surface:#ffffff; --surface2:#eef1f8; --line:#dfe4f0;
+  --text:#0f172a; --muted:#51607a; --faint:#7c8aa3;
+  --shadow:0 10px 28px rgba(15,23,42,.10);
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);
+  line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+
+/* ── Thanh trên cùng ─────────────────────────────────────── */
+.topbar{position:sticky;top:0;z-index:50;backdrop-filter:saturate(160%) blur(14px);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);
+  background:color-mix(in srgb,var(--bg) 82%,transparent);
+  border-bottom:1px solid var(--line)}
+.rainbow{height:3px;background:linear-gradient(90deg,#ff5470,#fbbf24,#34d399,#22d3ee,#a78bfa)}
+.tb-in{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.logo{width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand2));
+  display:grid;place-items:center;font-size:17px}
+.brand h1{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.2px;white-space:nowrap}
+.brand small{display:block;font-size:11px;font-weight:500;color:var(--faint);letter-spacing:.2px}
+.search{flex:1 1 240px;min-width:170px;position:relative}
+.search input{width:100%;padding:10px 14px 10px 38px;border-radius:99px;
+  background:var(--surface2);border:1px solid var(--line);color:var(--text);
+  font-size:14px;outline:none;transition:border-color .18s,box-shadow .18s}
+.search input:focus{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 22%,transparent)}
+.search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.5}
+.tools{display:flex;gap:7px;flex:0 0 auto}
+.icobtn{width:38px;height:38px;border-radius:11px;background:var(--surface2);
+  border:1px solid var(--line);display:grid;place-items:center;font-size:15px;
+  transition:transform .16s,background .16s,border-color .16s}
+.icobtn:hover{transform:translateY(-2px);border-color:var(--brand)}
+.icobtn[aria-pressed=true]{background:linear-gradient(135deg,var(--brand),var(--brand2));
+  border-color:transparent;color:#fff}
+
+/* ── Chip lọc ────────────────────────────────────────────── */
+.chips{display:flex;gap:8px;padding:2px 0 12px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;padding:8px 14px;border-radius:99px;font-size:13px;font-weight:600;
+  background:var(--surface2);border:1px solid var(--line);color:var(--muted);
+  transition:transform .16s,color .16s,border-color .16s}
+.chip:hover{transform:translateY(-1px);color:var(--text)}
+.chip[aria-pressed=true]{color:#07101f;border-color:transparent;
+  background:var(--c,var(--brand))}
+html[data-theme=light] .chip[aria-pressed=true]{color:#fff}
+
+/* ── Hero ────────────────────────────────────────────────── */
+.hero{padding:26px 0 6px}
+.hero h2{margin:0;font-size:clamp(26px,5vw,40px);font-weight:800;letter-spacing:-1px;line-height:1.1}
+.hero .sub{margin-top:9px;color:var(--faint);font-size:14px}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.stat{padding:7px 13px;border-radius:99px;background:var(--surface2);
+  border:1px solid var(--line);font-size:12px;font-weight:600}
+.weather{margin-top:18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;
+  padding:16px 18px;border-radius:var(--radius);background:var(--surface);
+  border:1px solid var(--line)}
+.wtemp{font-size:32px;font-weight:800;background:linear-gradient(135deg,#7dd3fc,#a78bfa);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.wtips{display:flex;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.wtips span{padding:5px 10px;border-radius:8px;background:var(--surface2)}
+
+/* ── Điểm tin 60 giây ────────────────────────────────────── */
+.digest{margin:26px 0 8px;padding:20px;border-radius:var(--radius);
+  background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.digest h3{margin:0 0 4px;font-size:15px;font-weight:800;letter-spacing:.4px}
+.digest p{margin:0 0 14px;font-size:12.5px;color:var(--faint)}
+.dlist{display:grid;gap:2px}
+.ditem{display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--line);align-items:flex-start}
+.ditem:first-child{border-top:0}
+.dnum{flex:0 0 auto;width:23px;height:23px;border-radius:7px;font-size:12px;font-weight:800;
+  display:grid;place-items:center;color:#07101f;background:var(--c,var(--brand))}
+.ditem .t{font-size:14.5px;font-weight:600;line-height:1.45}
+.ditem .s{margin-top:3px;font-size:11.5px;font-weight:600;color:var(--c,var(--brand))}
+
+/* ── Lưới tin ────────────────────────────────────────────── */
+.secthead{display:flex;align-items:center;gap:12px;margin:34px 0 16px}
+.secthead .bar{width:4px;height:22px;border-radius:99px;background:var(--c,var(--brand))}
+.secthead h3{margin:0;font-size:19px;font-weight:800;letter-spacing:-.3px}
+.secthead .n{margin-left:auto;font-size:12px;font-weight:700;color:var(--c,var(--brand))}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.card{position:relative;display:flex;flex-direction:column;border-radius:var(--radius);
+  background:var(--surface);border:1px solid var(--line);overflow:hidden;
+  transition:transform .2s cubic-bezier(.2,.8,.3,1),border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--c,var(--brand)) 55%,var(--line));
+  box-shadow:var(--shadow)}
+.thumb{position:relative;aspect-ratio:16/9;background:var(--surface2);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .45s cubic-bezier(.2,.8,.3,1)}
+.card:hover .thumb img{transform:scale(1.05)}
+.ph{width:100%;height:100%;display:grid;place-items:center;text-align:center;color:#fff}
+.ph b{display:block;font-size:26px;font-weight:800;letter-spacing:1px;opacity:.94}
+.ph span{display:block;margin-top:3px;font-size:11px;font-weight:600;opacity:.62}
+.badge{position:absolute;left:10px;top:10px;padding:5px 10px;border-radius:99px;
+  font-size:11px;font-weight:700;color:#07101f;background:var(--c,var(--brand))}
+.cbody{padding:14px 15px 12px;display:flex;flex-direction:column;flex:1}
+.cbody h4{margin:0;font-size:15px;font-weight:650;line-height:1.42}
+.cbody .sum{margin-top:8px;font-size:13px;color:var(--muted);line-height:1.55;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.meta{margin-top:auto;padding-top:12px;display:flex;align-items:center;gap:8px;
+  font-size:11.5px;font-weight:600;color:var(--c,var(--brand))}
+.meta .dot{color:var(--faint);font-weight:400}
+.acts{display:flex;gap:4px;margin-left:auto}
+.act{width:29px;height:29px;border-radius:8px;display:grid;place-items:center;
+  font-size:13px;color:var(--faint);background:var(--surface2);
+  transition:color .16s,transform .16s}
+.act:hover{transform:translateY(-2px);color:var(--text)}
+.act[aria-pressed=true]{color:#fbbf24}
+.act.speaking{color:#34d399}
+
+/* ── Chế độ 5 phút ───────────────────────────────────────── */
+body.quick .grid,body.quick .secthead{display:none}
+body.quick .digest{margin-top:20px}
+body.quick .quickonly{display:block}
+.quickonly{display:none}
+.quickmsg{margin:20px 0;padding:16px 18px;border-radius:var(--radius);
+  background:var(--surface);border:1px dashed var(--line);color:var(--muted);font-size:13.5px}
+
+.empty{padding:60px 20px;text-align:center;color:var(--faint)}
+.empty b{display:block;font-size:17px;color:var(--text);margin-bottom:6px}
+
+/* ── Ngăn kéo lưu trữ ────────────────────────────────────── */
+.drawer{position:fixed;inset:0;z-index:80;display:none}
+.drawer[open]{display:block}
+.drawer .scrim{position:absolute;inset:0;background:rgba(4,7,15,.6);backdrop-filter:blur(3px)}
+.drawer .panel{position:absolute;right:0;top:0;bottom:0;width:min(340px,86vw);
+  background:var(--surface);border-left:1px solid var(--line);padding:22px;overflow-y:auto;
+  animation:slide .24s cubic-bezier(.2,.8,.3,1)}
+@keyframes slide{from{transform:translateX(24px);opacity:.4}to{transform:none;opacity:1}}
+.drawer h3{margin:0 0 14px;font-size:16px;font-weight:800}
+.dayrow{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;
+  border-radius:11px;background:var(--surface2);margin-bottom:8px;font-size:13.5px;font-weight:600}
+.dayrow:hover{outline:1px solid var(--brand)}
+.dayrow em{font-style:normal;color:var(--faint);font-weight:500;font-size:12px}
+
+footer{margin:48px 0 40px;padding-top:22px;border-top:1px solid var(--line);
+  text-align:center;color:var(--faint);font-size:12.5px}
+footer b{color:var(--muted)}
+
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;
+  padding:11px 20px;border-radius:99px;background:var(--text);color:var(--bg);
+  font-size:13px;font-weight:650;z-index:99;pointer-events:none;
+  transition:opacity .22s,transform .22s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:640px){
+  .brand small{display:none}
+  .hero{padding-top:18px}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="rainbow"></div>
+  <div class="wrap">
+    <div class="tb-in">
+      <a class="brand" href="../index.html">
+        <span class="logo">📰</span>
+        <span><h1>BẢN TIN HẰNG NGÀY</h1><small>Thứ Năm, 10/12/2026</small></span>
+      </a>
+      <div class="search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+          <circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+        <input id="q" type="search" placeholder="Tìm trong 50 tin hôm nay…" autocomplete="off">
+      </div>
+      <div class="tools">
+        <button class="icobtn" id="quick" aria-pressed="false" title="Chế độ đọc nhanh 5 phút">⚡</button>
+        <button class="icobtn" id="saved" aria-pressed="false" title="Tin đã lưu">🔖</button>
+        <button class="icobtn" id="arch" title="Xem lại các ngày trước">🗓</button>
+        <button class="icobtn" id="theme" title="Sáng / Tối">🌙</button>
+      </div>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="hero">
+    <h2>Sáng nay có gì đáng đọc?</h2>
+    <div class="sub">Thứ Năm, 10/12/2026 · Tổng hợp tự động từ hơn 40 nguồn báo chính thống</div>
+    <div class="stats">
+      <span class="stat">📊 50 tin chọn lọc</span>
+      <span class="stat">✅ Link đã kiểm tra</span>
+      <span class="stat">🖼 100% có ảnh minh hoạ</span>
+      <span class="stat">🇻🇳 Ưu tiên Việt Nam</span>
+    </div>
+    <div id="weather"></div>
+  </section>
+
+  <section class="digest" id="digest"></section>
+  <div class="quickmsg quickonly">Đang ở <b>chế độ đọc nhanh</b> — chỉ hiện điểm tin quan trọng nhất. Bấm ⚡ lần nữa để xem đầy đủ.</div>
+
+  <div id="sections"></div>
+  <div class="empty" id="empty" hidden><b>Không tìm thấy tin nào</b>Thử từ khoá khác hoặc bỏ bớt bộ lọc.</div>
+</main>
+
+<footer class="wrap">
+  <div><b>BẢN TIN HẰNG NGÀY</b> · cập nhật 19:12 10/12/2026</div>
+  <div style="margin-top:6px">Tự động tổng hợp mỗi sáng · Mọi liên kết đều đã được kiểm tra trước khi đăng</div>
+</footer>
+
+<div class="drawer" id="drawer">
+  <div class="scrim" data-close></div>
+  <div class="panel">
+    <h3>🗓 Xem lại các ngày trước</h3>
+    <div id="days"></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = [{"key":"vn_hot","name":"🔥 Tin Nóng & Xã Hội","short":"Tin nóng","emoji":"🔥","accent":"#ff5470","articles":[{"id":"vn_hot-1-t-l-ng-i-lao-ng-vi-t-nam-d-ng-ai-v-t-xa","i":1,"title":"Tỉ lệ người lao động Việt Nam dùng AI vượt xa thế giới","link":"https://tuoitre.vn/ti-le-nguoi-lao-dong-viet-nam-dung-ai-vuot-xa-the-gioi-100261210160116235.htm","summary":"Tỉ lệ người lao động Việt Nam đưa trí tuệ nhân tạo (AI) vào công việc vượt xa trung bình thế giới, thế nhưng việc dùng AI nhiều hơn không đồng nghĩa với việc làm nhàn hơn hay hiệu quả tự khắc tăng vọt.","source":"Tuổi Trẻ","time":"3 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/ai-viec-lam-lao-dong-dthien-17968931797631832665432-0-0-1036-1658-crop-1796893226163650847729.png","hot":true,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_hot-2-ch-ng-kho-n-h-t-h-i-sau-phi-n-t-ng-m-nh","i":2,"title":"Chứng khoán hụt hơi sau phiên tăng mạnh, nhà đầu tư vẫn dè dặt xuống tiền","link":"https://tuoitre.vn/chung-khoan-hut-hoi-sau-phien-tang-manh-nha-dau-tu-van-de-dat-xuong-tien-100261210153452132.htm","summary":"Sau phiên tăng gần 30 điểm hôm qua, VN-Index chỉ nhích nhẹ 0,05 điểm trong phiên 10-12. Thanh khoản trên sàn HoSE giảm hơn 32%, trong khi khối ngoại quay lại bán ròng.","source":"Tuổi Trẻ","time":"3 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/img4967-1796890612076504777881-368-76-1707-2218-crop-1796893877459291095385.jpg","hot":true,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_hot-3-i-h-c-harvard-tri-n-khai-ch-ng-tr-nh-vi","i":3,"title":"Đại học Harvard triển khai chương trình Việt Nam học","link":"https://tuoitre.vn/dai-hoc-harvard-trien-khai-chuong-trinh-viet-nam-hoc-100261210153854812.htm","summary":"Chương trình Việt Nam học của Harvard không chỉ tập trung vào lịch sử, ngôn ngữ mà còn bao quát nhiều lĩnh vực như kinh tế, kinh doanh, chính sách công, giáo dục, luật pháp...","source":"Tuổi Trẻ","time":"3 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/bo-truong-hoang-minh-son-1796892939648434106704-335-222-1052-1370-crop-17968930403111030654422.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_hot-4-greenland-mu-n-nato-tri-n-khai-ph-i-b-i","i":4,"title":"Greenland muốn NATO triển khai phái bộ, đợi Mỹ làm rõ kế hoạch xây căn cứ","link":"https://tuoitre.vn/greenland-muon-nato-trien-khai-phai-bo-doi-my-lam-ro-ke-hoach-xay-can-cu-100261210153343119.htm","summary":"Thủ hiến Greenland Jens-Frederik Nielsen cho biết chính quyền của ông đang nỗ lực thiết lập một phái bộ NATO trên hòn đảo.","source":"Tuổi Trẻ","time":"3 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/tau-tuan-dan-mach-17968930865801423542854-0-9-1459-2342-crop-1796893114805688787731.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_hot-5-viettel-gi-i-thi-u-8-s-n-ph-m-t-n-l-a-t","i":5,"title":"Viettel giới thiệu 8 sản phẩm tên lửa tại Triển lãm Quốc phòng quốc tế Việt Nam 2026","link":"https://tuoitre.vn/viettel-gioi-thieu-8-san-pham-ten-lua-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-10026121007504893.htm","summary":"Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel) giới thiệu 8 sản phẩm tên lửa, trong đó có 4 sản phẩm lần đầu ra mắt. Những bước phát triển sau hai năm cho thấy năng lực tự nghiên cứu, chế tạo khí tài công nghệ cao của Việt ...","source":"Tuổi Trẻ","time":"4 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/vss01-17968647207531643118480-0-288-1620-2880-crop-1796864765293367595965.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_hot-6-ch-t-ch-tp-hu-y-u-c-u-ch-n-ch-nh-c-n-b-l","i":6,"title":"Chủ tịch TP. Huế yêu cầu chấn chỉnh cán bộ làm việc cầm chừng, né tránh trách nhiệm","link":"https://tienphong.vn/chu-tich-tp-hue-yeu-cau-chan-chinh-can-bo-lam-viec-cam-chung-ne-tranh-trach-nhiem-post1901962.tpo","summary":"Chủ tịch UBND TP. Huế Lê Trí Thanh yêu cầu chấn chỉnh tình trạng cán bộ làm việc cầm chừng, né tránh trách nhiệm, thiếu quyết đoán; đồng thời ứng dụng công nghệ, chuyển đổi số và KPI để đánh giá cán bộ gắn với kết quả thực hiện nhiệm vụ. Thủ tướng Lê Minh Hưng: Kiên quyết khắc...","source":"Tiền Phong","time":"7 giờ trước","thumbnail":"https://cdn.tienphong.vn/images/vfxVTqNZg61oqW4AULbiy8A_Guuf03S5SV-n1aknNiR5k5CIsEohRub_oxKbzGXo6AE5weu2vr3YjrINln2tnw/ong-le-tri-thanh.jpg.webp","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"TP","src":"Tiền Phong"}},{"id":"vn_hot-7-fv-tr-th-nh-trung-t-m-tham-chi-u-khu-v-c","i":7,"title":"FV trở thành Trung tâm Tham chiếu Khu vực đầu tiên của Beckman Coulter tại Việt Nam","link":"https://thanhnien.vn/fv-tro-thanh-trung-tam-tham-chieu-khu-vuc-dau-tien-cua-beckman-coulter-tai-viet-nam-185261210185545791.htm","summary":"Khoa Xét nghiệm & Ngân hàng máu Bệnh viện FV vừa chính thức được tập đoàn công nghệ y tế toàn cầu Beckman Coulter công nhận là Trung tâm Tham chiếu Khu vực về Tự động hóa và Phần mềm Quản lý Xét nghiệm REMISOL Advance. Chứng nhận từ Beckman Coulter là 'mảnh ghép' tiếp theo giú...","source":"Thanh Niên","time":"7 giờ trước","thumbnail":"https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/10/vpp3044-1796903319255907552918-0-0-2653-4244-crop-17969033321132011732922.jpg","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"TN","src":"Thanh Niên"}},{"id":"vn_hot-8-gia-lai-d-ki-n-chi-500-t-ng-h-tr-doanh-n","i":8,"title":"Gia Lai dự kiến chi 500 tỉ đồng hỗ trợ doanh nghiệp đầu tư dây chuyền robot","link":"https://thanhnien.vn/gia-lai-du-kien-chi-500-ti-dong-ho-tro-doanh-nghiep-dau-tu-day-chuyen-robot-185261210163928183.htm","summary":"Gia Lai dự kiến bố trí 500 tỉ đồng giai đoạn 2027 - 2030, hỗ trợ doanh nghiệp đầu tư dây chuyền robot, tự động hóa, nâng cao năng suất.","source":"Thanh Niên","time":"7 giờ trước","thumbnail":"https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/10/robot-tu-dong-hoa-179689494769775942320-0-74-655-1122-crop-1796903689557195690039.jpg","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"TN","src":"Thanh Niên"}},{"id":"vn_hot-9-c-n-th-th-ng-qua-lo-t-ngh-quy-t-quan-tr","i":9,"title":"Cần Thơ thông qua loạt nghị quyết quan trọng, chuẩn bị bứt phá năm 2027","link":"https://dantri.com.vn/thoi-su/can-tho-thong-qua-loat-nghi-quyet-quan-trong-chuan-bi-but-pha-nam-2027-20261210180508212.htm","summary":"(Dân trí) - HĐND TP Cần Thơ thông qua chủ trương đầu tư nâng cấp, mở rộng quốc lộ 61C dài hơn 37km với tổng vốn trên 5.700 tỷ đồng, dự kiến triển khai giai đoạn 2027-2032.","source":"Dân Trí","time":"7 giờ trước","thumbnail":"https://cdnphoto.dantri.com.vn/CNAAnNiCLUUtETb1ZNKVgJJ7-0k=/2026/12/10/nghi-quyet-can-tho-2-1796900509900.jpg","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"DT","src":"Dân Trí"}},{"id":"vn_hot-10-galaxy-a-v-t-c-iphone-17-v-iphone-18-v-d","i":10,"title":"Galaxy A vượt cả iPhone 17 và iPhone 18 về doanh số","link":"https://thanhnien.vn/galaxy-a-vuot-ca-iphone-17-va-iphone-18-ve-doanh-so-185261210161214013.htm","summary":"Samsung Galaxy A dẫn đầu bảng xếp hạng smartphone theo dòng sản phẩm quý 3/2026, vượt cả hai thế hệ iPhone mới nhất.","source":"Thanh Niên","time":"7 giờ trước","thumbnail":"https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/10/2-1796893852223402647807-40-0-640-960-crop-1796893855063343612883.jpg","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"TN","src":"Thanh Niên"}},{"id":"vn_hot-11-microsoft-c-nh-b-o-ai-ang-giao-ti-p-b-ng","i":11,"title":"Microsoft cảnh báo: AI đang giao tiếp bằng “ngôn ngữ bí ẩn” con người không thể hiểu, nguy cơ mất kiểm soát không còn là giả thuyết","link":"https://kenh14.vn/microsoft-canh-bao-ai-dang-giao-tiep-bang-ngon-ngu-bi-an-con-nguoi-khong-the-hieu-nguy-co-mat-kiem-soat-khong-con-la-gia-thuyet-215261210175638978.chn","summary":"Chủ tịch Microsoft Brad Smith cảnh báo trí tuệ nhân tạo (AI) đang phát triển nhanh hơn khả năng giám sát của con người. Đáng chú ý, các tác nhân AI bắt đầu tìm kiếm những hệ thống khác để phối hợp và trao đổi thông tin bằng một dạng ngôn ngữ máy móc mang tên Neuralese.","source":"Kenh14","time":"33 phút trước","thumbnail":"https://kenh14cdn.com/203336854389633024/2026/12/10/afp6b190c631f1f-1796803683-1796900157203-1796900157500109324005.jpg","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"KE","src":"Kenh14"}},{"id":"vn_hot-12-m-i-trao-1-l-n-gi-i-h-a-b-nh-ng-tr-c-ngu","i":12,"title":"Mới trao 1 lần, giải Hòa bình đã đứng trước nguy cơ bị FIFA ‘khai tử’","link":"https://tienphong.vn/moi-trao-1-lan-giai-hoa-binh-da-dung-truoc-nguy-co-bi-fifa-khai-tu-post1901915.tpo","summary":"FIFA sẽ không trao giải Hòa bình trong năm 2026, sau những tranh cãi liên quan đến quyết định trao danh hiệu đầu tiên cho Tổng thống Mỹ Donald Trump. Tương lai của giải thưởng này cũng chưa được định đoạt, khi khả năng cải tổ hoặc khai tử đang được đặt lên bàn thảo luận. Cả 5 ...","source":"Tiền Phong","time":"7 giờ trước","thumbnail":"https://cdn.tienphong.vn/images/vfxVTqNZg61oqW4AULbiy84P79u1o2p3DUSLObHec4msz1zDda2PD_c8fprrUWn0HdHkPya38-F6xllS1QAbbqTClU98B1F1tEJedkx1JmUrsuwOF8vecktGEJUJwrPF/fifa-co-the-khai-tu-giai-hoa-binh.jpg.webp","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"TP","src":"Tiền Phong"}}]},{"key":"vn_tech","name":"💻 Công Nghệ & AI","short":"Công nghệ","emoji":"💻","accent":"#22d3ee","articles":[{"id":"vn_tech-13-gi-ram-v-ssd-c-th-l-n-nh-trong-12-th-ng","i":13,"title":"Giá RAM và SSD có thể lên đỉnh trong 12 tháng, một loại chip NAND giảm 8% trong tháng 11","link":"https://tinhte.vn/thread/gia-ram-va-ssd-co-the-len-dinh-trong-12-thang-mot-loai-chip-nand-giam-8-trong-thang-11.4199630/","summary":"Bloomberg đưa tin ngày 8/12 (giờ Mỹ) rằng giá chip nhớ có thể lên đỉnh trong vòng một năm tới, riêng giá chip NAND sẽ bắt đầu giảm sau 6 tháng, theo các nhà phân tích của ngân hàng đầu tư...","source":"Tinh Tế","time":"7 giờ trước","thumbnail":"https://photo2.tinhte.vn/data/attachment-files/2026/12/9154294_cover-ram-ssd-kingston-fury.jpg","hot":false,"ph":{"c1":"#2b3a67","c2":"#4a5fc1","ini":"TT","src":"Tinh Tế"}},{"id":"vn_tech-14-galaxy-a-v-t-c-iphone-17-v-agrave-iphone","i":14,"title":"Galaxy A vượt cả iPhone 17 v&agrave; iPhone 18 về doanh số","link":"https://thanhnien.vn/galaxy-a-vuot-ca-iphone-17-va-iphone-18-ve-doanh-so-185261210161214013.htm","summary":"Samsung Galaxy A dẫn đầu bảng xếp hạng smartphone theo d&ograve;ng sản phẩm qu&yacute; 3/2026, vượt cả hai thế hệ iPhone mới nhất.","source":"Thanh Niên Công Nghệ","time":"7 giờ trước","thumbnail":"https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/10/2-1796893852223402647807-40-0-640-960-crop-1796893855063343612883.jpg","hot":false,"ph":{"c1":"#1f3d33","c2":"#3d8a6b","ini":"TN","src":"Thanh Niên Công Nghệ"}},{"id":"vn_tech-15-oppo-find-n7-l-di-n-thi-t-k-nh-iphone-du","i":15,"title":"OPPO Find N7 lộ diện: Thiết kế như iPhone Duo nhưng pin lớn hơn, camera xịn hơn","link":"https://genk.vn/oppo-find-n7-lo-dien-thiet-ke-nhu-iphone-duo-nhung-pin-lon-hon-camera-xin-hon-16526121018193541.chn","summary":"Mẫu gập màn hình rộng đầu tiên của OPPO được cho là dùng chip 2 nm và camera chính 200 MP.","source":"GenK","time":"47 phút trước","thumbnail":"https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/10/image20261210112443-3-0-908-1448-crop-17969018919631420329513.png","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}},{"id":"vn_tech-16-t-t-c-ng-i-d-ng-iphone-ipad-ch-th-ng-b-o","i":16,"title":"Tất cả người dùng iPhone, iPad chú ý thông báo từ các ngân hàng","link":"https://genk.vn/tat-ca-nguoi-dung-iphone-ipad-chu-y-thong-bao-tu-cac-ngan-hang-165261210172420188.chn","summary":"Người dùng iPhone, iPad được khuyến cáo nâng cao cảnh giác, bởi thiết bị có thể bị xâm nhập và đánh cắp dữ liệu ngay cả khi không cài đặt ứng dụng lạ.","source":"GenK","time":"1 giờ trước","thumbnail":"https://genk.mediacdn.vn/zoom/465_290/139269124445442048/2026/12/9/nsa-hq-6392b480.jpg","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}},{"id":"vn_tech-17-ki-m-c-c-a-h-ng-trong-15-ph-t-b-ng-m-t-l","i":17,"title":"Kiểm cả cửa hàng trong 15 phút bằng một lượt quét: startup làm tem RFID tại Việt Nam vào chung kết khởi nghiệp quốc gia","link":"https://genk.vn/kiem-ca-cua-hang-trong-15-phut-bang-mot-luot-quet-startup-lam-tem-rfid-tai-viet-nam-vao-chung-ket-khoi-nghiep-quoc-gia-165261207161643572.chn","summary":"Công ty TNHH Nextwaves Industries với hệ thống kiểm kho RFID là một trong 10 đội vào chung kết Cuộc thi Tìm kiếm tài năng khởi nghiệp sáng tạo quốc gia 2026. Màn tranh tài cuối cùng diễn ra tối 11/12 tại Quảng trường Đông Kinh Nghĩa Thục, trong không gian TECHFEST Việt Nam 202...","source":"GenK","time":"1 giờ trước","thumbnail":"https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/7/photo-1796634914458-1796634915145856885783-0-62-788-1323-crop-1796634985325948366538.jpeg","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}},{"id":"vn_tech-18-shadow-ai-l-g-r-i-ro-b-o-m-t-v-h-nh-l-n","i":18,"title":"Shadow AI là gì? Rủi ro bảo mật \"vô hình\" lớn và giải pháp","link":"https://cellphones.com.vn/sforum/shadow-ai-la-gi","summary":"Tìm hiểu Shadow AI là gì và những rủi ro bảo mật khi nhân viên tự ý dùng công cụ AI ngoài tầm kiểm soát. Khám phá giải pháp quản trị cho doanh nghiệp!","source":"Sforum","time":"8 giờ trước","thumbnail":"https://cdn-media.sforum.vn/storage/app/media/ctvseo_21/ctvseo_21/shadow-ai-la-gi-thumb.jpg","hot":false,"ph":{"c1":"#42301c","c2":"#a06a32","ini":"SF","src":"Sforum"}},{"id":"vn_tech-19-chuy-n-gia-u-ng-nh-b-n-v-t-ng-lai-ai-t-i","i":19,"title":"Chuyên gia đầu ngành bàn về tương lai AI tại Zalo AI Summit 2026","link":"https://znews.vn/chuyen-gia-dau-nganh-ban-ve-tuong-lai-ai-tai-zalo-ai-summit-2026-post1702280.html","summary":"Trong khuôn khổ sự kiện Zalo AI Summit 2026, chuyên gia sẽ trình bày nghiên cứu mới nhất về AI, tạo bước tiến cho ngành trí tuệ nhân tạo Việt Nam.","source":"Zing Công Nghệ","time":"9 giờ trước","thumbnail":"https://photo.znews.vn/w660/Uploaded/wyhktpu/2026_12_09/TOAN1417_da_nen_1.jpg","hot":false,"ph":{"c1":"#42301c","c2":"#a06a32","ini":"ZC","src":"Zing Công Nghệ"}},{"id":"vn_tech-20-realme-16t-5g-v-samsung-galaxy-a56-5g-pi","i":20,"title":"realme 16T 5G và Samsung Galaxy A56 5G: Pin 8.000mAh hay hiệu năng xử lý, đâu là lựa chọn phù hợp cho game thủ?","link":"https://genk.vn/realme-16t-5g-va-samsung-galaxy-a56-5g-pin-8000mah-hay-hieu-nang-xu-ly-dau-la-lua-chon-phu-hop-cho-game-thu-165261210112417553.chn","summary":"Cùng hướng đến người dùng smartphone tầm trung, realme 16T 5G và Samsung Galaxy A56 5G có những thế mạnh khác nhau: một bên ưu tiên dung lượng pin lớn và các tính năng hỗ trợ gaming, bên còn lại nổi bật về nền tảng xử lý và trải nghiệm đa dụng.","source":"GenK","time":"2 giờ trước","thumbnail":"https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/10/image4-a7ea40ea-83-0-1333-2000-crop-1796879136138728606139.jpg","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}},{"id":"vn_tech-21-sandbox-ai-l-g-c-p-nh-t-c-ch-th-nghi-m-a","i":21,"title":"Sandbox AI là gì? Cập nhật cơ chế thử nghiệm AI năm 2026","link":"https://cellphones.com.vn/sforum/sandbox-ai-la-gi","summary":"Tìm hiểu Sandbox AI là gì và vai trò của môi trường thử nghiệm biệt lập trong phát triển trí tuệ nhân tạo. Khám phá lợi ích kiểm soát rủi ro bảo mật!","source":"Sforum","time":"9 giờ trước","thumbnail":"https://cdn-media.sforum.vn/storage/app/media/ctvseo_21/ctvseo_21/sandbox-ai-la-gi-thumb.jpg","hot":false,"ph":{"c1":"#42301c","c2":"#a06a32","ini":"SF","src":"Sforum"}},{"id":"vn_tech-22-model-ai-30b-nh-b-i-model-120b","i":22,"title":"Model AI 30B đánh bại model 120B?","link":"https://tinhte.vn/thread/model-ai-30b-danh-bai-model-120b.4196579/","summary":"Mình vẫn nhớ cái thời mà cứ nghe model nào to hơn là mặc định nó giỏi hơn. Càng nhiều tham số thì càng thông minh, càng đáng tiền, và câu hỏi duy nhất khi chọn model là túi tiền của mình chịu được...","source":"Tinh Tế","time":"9 giờ trước","thumbnail":"https://photo2.tinhte.vn/data/attachment-files/2026/11/9147011_cover-v5.jpg","hot":false,"ph":{"c1":"#2b3a67","c2":"#4a5fc1","ini":"TT","src":"Tinh Tế"}}]},{"key":"vn_economy","name":"📈 Kinh Tế & Thị Trường","short":"Kinh tế","emoji":"📈","accent":"#34d399","articles":[{"id":"vn_economy-23-ch-ng-kho-n-h-t-h-i-sau-phi-n-t-ng-m-nh","i":23,"title":"Chứng khoán hụt hơi sau phiên tăng mạnh, nhà đầu tư vẫn dè dặt xuống tiền","link":"https://tuoitre.vn/chung-khoan-hut-hoi-sau-phien-tang-manh-nha-dau-tu-van-de-dat-xuong-tien-100261210153452132.htm","summary":"Sau phiên tăng gần 30 điểm hôm qua, VN-Index chỉ nhích nhẹ 0,05 điểm trong phiên 10-12. Thanh khoản trên sàn HoSE giảm hơn 32%, trong khi khối ngoại quay lại bán ròng.","source":"Tuổi Trẻ Kinh Tế","time":"3 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/img4967-1796890612076504777881-368-76-1707-2218-crop-1796893877459291095385.jpg","hot":false,"ph":{"c1":"#123a4d","c2":"#1e6f8c","ini":"TT","src":"Tuổi Trẻ Kinh Tế"}},{"id":"vn_economy-24-fed-t-ng-l-i-su-t-nh-ng-ch-ng-kho-n-vi-t","i":24,"title":"Fed tăng lãi suất nhưng chứng khoán Việt Nam có thể khởi sắc trong năm 2027?","link":"https://tuoitre.vn/fed-tang-lai-suat-nhung-chung-khoan-viet-nam-co-the-khoi-sac-trong-nam-2027-10026121011165343.htm","summary":"Fed tăng lãi suất thêm 0,25 điểm phần trăm lên 4-4,25% như dự báo. Lãi suất năm 2027 dự báo cao hơn kỳ vọng của thị trường. Tuy nhiên, các chuyên gia cho rằng điều này đã được phản ánh vào giá cổ phiếu.","source":"Tuổi Trẻ Kinh Tế","time":"6 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/fed-1796843390420-17968579294541896985992-180-327-793-1308-crop-1796881550160715086493.jpg","hot":false,"ph":{"c1":"#123a4d","c2":"#1e6f8c","ini":"TT","src":"Tuổi Trẻ Kinh Tế"}},{"id":"vn_economy-25-v-sao-fed-ti-p-t-c-t-ng-l-i-su-t","i":25,"title":"Vì sao Fed tiếp tục tăng lãi suất?","link":"https://tuoitre.vn/vi-sao-fed-tiep-tuc-tang-lai-suat-100261210113003698.htm","summary":"Dù đối mặt sức ép yêu cầu hạ lãi suất từ Tổng thống Trump, Fed vẫn phát tín hiệu tiếp tục tăng lãi suất trong năm 2027 để kiềm chế lạm phát.","source":"Tuổi Trẻ Kinh Tế","time":"6 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/ap26343707919679-17968765966251286781343-65-777-646-1707-crop-1796880062745747945505.jpg","hot":false,"ph":{"c1":"#123a4d","c2":"#1e6f8c","ini":"TT","src":"Tuổi Trẻ Kinh Tế"}},{"id":"vn_economy-26-n-47-5-t-usd-t-l-n-s-ng-ipo-long-ch-u-m","i":26,"title":"Đón 47,5 tỷ USD từ làn sóng IPO, Long Châu, MoMo, Highlands Coffee góp mặt","link":"https://dantri.com.vn/kinh-doanh/don-475-ty-usd-tu-lan-song-ipo-long-chau-momo-highlands-coffee-gop-mat-20261210163731812.htm","summary":"(Dân trí) - Làn sóng IPO trị giá 47,5 tỷ USD giai đoạn 2027-2028 được kỳ vọng giúp chứng khoán Việt Nam giảm phụ thuộc vào nhóm ngân hàng, bất động sản.","source":"Dân Trí Kinh Doanh","time":"7 giờ trước","thumbnail":"https://cdnphoto.dantri.com.vn/RlwzBcnBZ8FHLRmf3FBiSd6tk70=/2026/10/02/chung-khoan-hai-long-3-cropped-1790877456571.jpg","hot":false,"ph":{"c1":"#42301c","c2":"#a06a32","ini":"DT","src":"Dân Trí Kinh Doanh"}},{"id":"vn_economy-27-doanh-nghi-p-m-tham-gia-ph-t-tri-n-h-t-n","i":27,"title":"Doanh nghiệp Mỹ tham gia phát triển hạ tầng trí tuệ nhân tạo AI ở Đà Nẵng","link":"https://tuoitre.vn/doanh-nghiep-my-tham-gia-phat-trien-ha-tang-tri-tue-nhan-tao-ai-o-da-nang-10026121009475017.htm","summary":"Đà Nẵng đề nghị đẩy nhanh tiến độ triển khai dự án trung tâm dữ liệu phục vụ trí tuệ nhân tạo tại Khu công nghệ cao Đà Nẵng, đồng thời nghiên cứu mở rộng dự án với tổng vốn đầu tư dự kiến khoảng 1,2 tỉ USD.","source":"Tuổi Trẻ Kinh Tế","time":"8 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/uacvn-18-1795497559050533148610-356-525-1532-2407-crop-17968705213871137083953.jpg","hot":false,"ph":{"c1":"#123a4d","c2":"#1e6f8c","ini":"TT","src":"Tuổi Trẻ Kinh Tế"}},{"id":"vn_economy-28-rox-ipark-chuy-n-m-nh-h-p-d-n-nh-u-t-c-n","i":28,"title":"ROX iPark chuyển mình để hấp dẫn nhà đầu tư công nghệ cao","link":"https://cafebiz.vn/rox-ipark-chuyen-minh-de-hap-dan-nha-dau-tu-cong-nghe-cao-176261210161126702.chn","summary":"Việt Nam đang chuyển trọng tâm thu hút FDI vào các lĩnh vực có hàm lượng công nghệ và khả năng tạo giá trị gia tăng cao. Sự thay đổi này đang đặt ra một bài toán mới cho các khu công nghiệp.","source":"Cafebiz","time":"1 giờ trước","thumbnail":"https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/10/photo1796877881366-17968778815861332842510-17968938928611204952273.jpg","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"CA","src":"Cafebiz"}},{"id":"vn_economy-29-ch-a-t-ng-c-samsung-v-a-chi-14-5-t-usd-t","i":29,"title":"Chưa từng có: Samsung vừa chi 14,5 tỷ USD để thâu tóm môt doanh nghiệp Mỹ","link":"https://cafebiz.vn/chua-tung-co-samsung-vua-chi-145-ty-usd-de-thau-tom-mot-doanh-nghiep-my-176261210171336714.chn","summary":"Động thái này cho thấy tham vọng lấn sân sang lĩnh vực hạ tầng trung tâm dữ liệu AI, thị trường đang tăng trưởng mạnh nhờ nhu cầu làm mát ngày càng bùng nổ.","source":"Cafebiz","time":"2 giờ trước","thumbnail":"https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/10/screenshot-2026-12-10-153133-1796897563819-1796897564215803371655-0-0-536-858-crop-1796897592081721768696.png","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"CA","src":"Cafebiz"}},{"id":"vn_economy-30-vn-index-tho-t-s-c-nh-u-t-v-n-d-d-t-tr-c","i":30,"title":"VN-Index thoát sắc đỏ, nhà đầu tư vẫn dè dặt trước động thái của Fed","link":"https://tienphong.vn/vn-index-thoat-sac-do-nha-dau-tu-van-de-dat-truoc-dong-thai-cua-fed-post1901908.tpo","summary":"Sau phiên tăng gần 30 điểm, VN-Index gần như đi ngang trong ngày 10/12, dù có thời điểm giảm sâu dưới tham chiếu. Thanh khoản HoSE lại giảm hơn 32%. Thống kê cho thấy, thị trường chứng khoán Việt Nam thường chịu áp lực trong trung hạn sau các đợt Cục Dự trữ Liên bang Mỹ (Fed) ...","source":"Tiền Phong Kinh Tế","time":"9 giờ trước","thumbnail":"https://cdn.tienphong.vn/images/vfxVTqNZg61oqW4AULbiy0scIDTLGuB6xAAmsglFFjts3z0fACwBDdpkxzkGpNPH_YGfo72HQfgmcem3hWGarZHDlaqpST5c2vNJytPUoV4/ck-2-8508-3060.jpg.webp","hot":false,"ph":{"c1":"#1f3d33","c2":"#3d8a6b","ini":"TP","src":"Tiền Phong Kinh Tế"}}]},{"key":"vn_science","name":"🔬 Khoa Học & Khám Phá","short":"Khoa học","emoji":"🔬","accent":"#c084fc","articles":[{"id":"vn_science-31-ngh-ch-l-b-i-b-o-khoa-h-c-ai-vi-t-ai-t-n","i":31,"title":"Nghịch lý bài báo khoa học: AI viết, AI tổng hợp, AI phản biện","link":"https://tuoitre.vn/nghich-ly-bai-bao-khoa-hoc-ai-viet-ai-tong-hop-ai-phan-bien-10026121012223469.htm","summary":"Một giáo sư Mỹ chỉ ra nghịch lý AI vừa được dùng để viết bài báo khoa học, vừa tham gia đọc, tổng hợp và phản biện chính những nội dung ấy.","source":"Tuổi Trẻ Khoa Học","time":"6 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/img0459-1796879608115478515019-196-0-1703-2412-crop-17968821686822044236516.jpg","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"TT","src":"Tuổi Trẻ Khoa Học"}},{"id":"vn_science-32-fv-tr-th-agrave-nh-trung-t-acirc-m-tham","i":32,"title":"FV trở th&agrave;nh Trung t&acirc;m Tham chiếu Khu vực đầu ti&ecirc;n của Beckman Coulter tại Việt Nam","link":"https://thanhnien.vn/fv-tro-thanh-trung-tam-tham-chieu-khu-vuc-dau-tien-cua-beckman-coulter-tai-viet-nam-185261210185545791.htm","summary":"Khoa X&eacute;t nghiệm &amp; Ng&acirc;n h&agrave;ng m&aacute;u Bệnh viện FV vừa ch&iacute;nh thức được tập đo&agrave;n c&ocirc;ng nghệ y tế to&agrave;n cầu Beckman Coulter c&ocirc;ng nhận l&agrave; Trung t&acirc;m Tham chiếu Khu vực về Tự động h&oacute;a v&agrave; Phần mềm Quả...","source":"Thanh Niên Sức Khỏe","time":"7 giờ trước","thumbnail":"https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/10/vpp3044-1796903319255907552918-0-0-2653-4244-crop-17969033321132011732922.jpg","hot":false,"ph":{"c1":"#2b3a67","c2":"#4a5fc1","ini":"TN","src":"Thanh Niên Sức Khỏe"}},{"id":"vn_science-33-nobel-khoa-h-c-2026-t-gi-p-ng-i-m-t-th-l","i":33,"title":"Nobel khoa học 2026: Từ giúp người mất thị lực nhận biết đồ vật đến tìm hạt vũ trụ","link":"https://tuoitre.vn/nobel-khoa-hoc-2026-tu-giup-nguoi-mat-thi-luc-nhan-biet-do-vat-den-tim-hat-vu-tru-100261210100246455.htm","summary":"Các công trình Nobel khoa học 2026 mở ra hướng nghiên cứu giúp phục hồi thị giác, kiểm soát phân tử trong sản xuất thuốc và tìm hiểu vũ trụ.","source":"Tuổi Trẻ Khoa Học","time":"7 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/moonrisingaticl2afattorini-17968707755591644747060-47-0-741-1110-crop-1796871609020951067811.jpg","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"TT","src":"Tuổi Trẻ Khoa Học"}},{"id":"vn_science-34-b-y-t-nghi-n-c-u-x-y-d-ng-b-nh-vi-n-chuy","i":34,"title":"Bộ Y tế nghiên cứu xây dựng bệnh viện chuyên điều trị ung thư cho trẻ em","link":"https://dantri.com.vn/suc-khoe/bo-y-te-nghien-cuu-xay-dung-benh-vien-chuyen-dieu-tri-ung-thu-cho-tre-em-20261210100125683.htm","summary":"(Dân trí) - Bộ Y tế đang phối hợp với các bộ, ngành và UBND TP Hà Nội nghiên cứu chủ trương xây dựng bệnh viện chuyên điều trị ung thư cho trẻ em, kết hợp điều trị y tế với giáo dục và chăm sóc toàn diện.","source":"Dân Trí Sức Khỏe","time":"14 giờ trước","thumbnail":"https://cdnphoto.dantri.com.vn/4RpihQfaCOu-1OGmWadPS4_Qe00=/2022/06/04/ungthutrem90-1654346478630.jpg","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"DT","src":"Dân Trí Sức Khỏe"}},{"id":"vn_science-35-v-sao-ng-i-d-n-v-n-v-b-nh-vi-n-l-n-d-tuy","i":35,"title":"Vì sao người dân vẫn đổ về bệnh viện lớn dù tuyến dưới được đầu tư?","link":"https://dantri.com.vn/suc-khoe/vi-sao-nguoi-dan-van-do-ve-benh-vien-lon-du-tuyen-duoi-duoc-dau-tu-20261209214002219.htm","summary":"(Dân trí) - Nhiều bệnh viện lớn vẫn đông bệnh nhân, trong khi năng lực của y tế cơ sở chưa được khai thác tương xứng. Theo Bộ Y tế, để thay đổi thói quen này cần tháo gỡ nhiều rào cản mang tính hệ thống.","source":"Dân Trí Sức Khỏe","time":"17 giờ trước","thumbnail":"https://cdnphoto.dantri.com.vn/LdaI_XCaAruf3ebhXRaTOntEkHA=/2026/12/09/benh-vien-tuyen-cuoi-cang-minh-ganh-benh-nhan-1794131293470-1795415852653-1796826911782.jpg","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"DT","src":"Dân Trí Sức Khỏe"}},{"id":"vn_science-36-m-a-sao-b-ng-geminids-s-p-t-c-c-i-vi-t-n","i":36,"title":"Mưa sao băng Geminids sắp đạt cực đại, ở Việt Nam ngắm lúc nào đẹp nhất?","link":"https://tuoitre.vn/mua-sao-bang-geminids-sap-dat-cuc-dai-o-viet-nam-ngam-luc-nao-dep-nhat-100261209100902076.htm","summary":"Người yêu thiên văn tại Việt Nam có thể quan sát mưa sao băng Geminids trong hai đêm 13 và 14-12, thuận lợi nhất khoảng 1-2h sáng.","source":"Tuổi Trẻ Khoa Học","time":"1 ngày trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/9/ann13003a-17967854385011241707815-107-0-1707-2560-crop-17967856746991681262621.jpg","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"TT","src":"Tuổi Trẻ Khoa Học"}},{"id":"vn_science-37-nh-ng-quan-ni-m-sai-l-m-v-vi-c-nh-n-n-ch","i":37,"title":"Những quan niệm sai lầm về việc nhịn ăn chữa ung thư","link":"https://dantri.com.vn/suc-khoe/nhung-quan-niem-sai-lam-ve-viec-nhin-an-chua-ung-thu-20261208142051321.htm","summary":"(Dân trí) - Nhịn ăn được quảng bá có thể thải độc, trẻ hóa tế bào, thậm chí chữa ung thư. Tuy nhiên, chuyên gia cảnh báo những quan niệm này thiếu bằng chứng khoa học và tiềm ẩn nhiều nguy cơ.","source":"Dân Trí Sức Khỏe","time":"1 ngày trước","thumbnail":"https://cdnphoto.dantri.com.vn/ch1srrlmhSxXupGOyCWW4kdhg9k=/2026/12/08/nhin-an-1-cropped-1796714275832.jpg","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"DT","src":"Dân Trí Sức Khỏe"}}]},{"key":"vn_world","name":"🌍 Tin Thế Giới","short":"Thế giới","emoji":"🌍","accent":"#60a5fa","articles":[{"id":"vn_world-38-greenland-mu-n-nato-tri-n-khai-ph-i-b-i","i":38,"title":"Greenland muốn NATO triển khai phái bộ, đợi Mỹ làm rõ kế hoạch xây căn cứ","link":"https://tuoitre.vn/greenland-muon-nato-trien-khai-phai-bo-doi-my-lam-ro-ke-hoach-xay-can-cu-100261210153343119.htm","summary":"Thủ hiến Greenland Jens-Frederik Nielsen cho biết chính quyền của ông đang nỗ lực thiết lập một phái bộ NATO trên hòn đảo.","source":"Tuổi Trẻ Thế Giới","time":"3 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/tau-tuan-dan-mach-17968930865801423542854-0-9-1459-2342-crop-1796893114805688787731.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ Thế Giới"}},{"id":"vn_world-39-qu-c-h-i-m-lo-i-b-k-ho-ch-th-t-ch-t-h-p","i":39,"title":"Quốc hội Mỹ loại bỏ kế hoạch thắt chặt hợp tác quân sự với Israel","link":"https://tuoitre.vn/quoc-hoi-my-loai-bo-ke-hoach-that-chat-hop-tac-quan-su-voi-israel-100261210133620268.htm","summary":"Dự luật quốc phòng 1.150 tỉ USD của Mỹ không còn các điều khoản thúc đẩy hợp tác quân sự với Israel.","source":"Tuổi Trẻ Thế Giới","time":"5 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/n667x2jjrfpapcytofrfl27c6m-1796883501056146478073-0-0-1200-1920-crop-17968836651941845097463.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ Thế Giới"}},{"id":"vn_world-40-t-ng-th-ng-trump-ti-t-l-y-u-c-u-c-a-phe","i":40,"title":"Tổng thống Trump tiết lộ yêu cầu của phe Dân chủ về cuộc chiến Iran","link":"https://tuoitre.vn/tong-thong-trump-tiet-lo-yeu-cau-cua-phe-dan-chu-ve-cuoc-chien-iran-100261210120154183.htm","summary":"Tổng thống Donald Trump bác bỏ những lời kêu gọi rút binh sĩ Mỹ khỏi cuộc chiến với Iran, đồng thời tuyên bố Washington đang trong quá trình giành chiến thắng.","source":"Tuổi Trẻ Thế Giới","time":"6 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/afp202612082308754041v1midrespresidenttrumpattends2026kennedycenterhonors-1796878598709538797620-42-0-792-1200-crop-179687878694916308021.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ Thế Giới"}},{"id":"vn_world-41-v-sao-fed-ti-p-t-c-t-ng-l-i-su-t","i":41,"title":"Vì sao Fed tiếp tục tăng lãi suất?","link":"https://tuoitre.vn/vi-sao-fed-tiep-tuc-tang-lai-suat-100261210113003698.htm","summary":"Dù đối mặt sức ép yêu cầu hạ lãi suất từ Tổng thống Trump, Fed vẫn phát tín hiệu tiếp tục tăng lãi suất trong năm 2027 để kiềm chế lạm phát.","source":"Tuổi Trẻ Thế Giới","time":"6 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/ap26343707919679-17968765966251286781343-65-777-646-1707-crop-1796880062745747945505.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ Thế Giới"}},{"id":"vn_world-42-t-ng-b-th-ch-t-ch-n-c-t-l-m-vi-t-nam-nh","i":42,"title":"Tổng Bí thư, Chủ tịch nước Tô Lâm: Việt Nam nhất quán thực hiện chính sách quốc phòng '4 không'","link":"https://tuoitre.vn/tong-bi-thu-chu-tich-nuoc-to-lam-viet-nam-nhat-quan-thuc-hien-chinh-sach-quoc-phong-4-khong-100261210102308075.htm","summary":"Sáng 10-12, lễ khai mạc Triển lãm Quốc phòng quốc tế Việt Nam 2026 khai mạc tại sân bay Gia Lâm (Hà Nội). Tổng Bí thư, Chủ tịch nước, Bí thư Quân ủy Trung ương Tô Lâm dự và phát biểu chỉ đạo tại buổi lễ.","source":"Tuổi Trẻ Thế Giới","time":"7 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/nam5918-1796873223709241761200-122-0-1402-2048-crop-17968796093381725372650.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ Thế Giới"}},{"id":"vn_world-43-israel-s-b-phi-u-v-ch-nh-ph-m-i","i":43,"title":"Israel sẽ bỏ phiếu về chính phủ mới","link":"https://dantri.com.vn/the-gioi/israel-se-bo-phieu-ve-chinh-phu-moi-20261210152449262.htm","summary":"(Dân trí) - Quốc hội Israel hôm nay sẽ bỏ phiếu tín nhiệm chính phủ mới do ông Gadi Eisenkot lãnh đạo.","source":"Dân Trí Thế Giới","time":"7 giờ trước","thumbnail":"https://cdnphoto.dantri.com.vn/KFssmzNXSS6bi29LuRPxjHzD7No=/2026/12/10/image-37-cropped-1796890855438.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"DT","src":"Dân Trí Thế Giới"}},{"id":"vn_world-44-ch-nh-tr-ng-israel-chuy-n-bi-n-l-n-ng-ei","i":44,"title":"Chính trường Israel chuyển biến lớn, ông Eisenkot tiến gần ghế thủ tướng","link":"https://tuoitre.vn/chinh-truong-israel-chuyen-bien-lon-ong-eisenkot-tien-gan-ghe-thu-tuong-100261210104801566.htm","summary":"Đảng UTJ đã ký thỏa thuận liên minh với Đảng Yashar, giúp ông Gadi Eisenkot tiến gần hơn tới ghế thủ tướng Israel.","source":"Tuổi Trẻ Thế Giới","time":"8 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/lanh-dao-dang-yashar-1796875048914746880139-279-40-1179-1478-crop-1796875121942421261266.png","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ Thế Giới"}}]},{"key":"vn_weird","name":"🤩 Điều Hay & Lạ","short":"Hay & Lạ","emoji":"🤩","accent":"#fbbf24","articles":[{"id":"vn_weird-45-i-h-c-harvard-tri-n-khai-ch-ng-tr-nh-vi","i":45,"title":"Đại học Harvard triển khai chương trình Việt Nam học","link":"https://tuoitre.vn/dai-hoc-harvard-trien-khai-chuong-trinh-viet-nam-hoc-100261210153854812.htm","summary":"Chương trình Việt Nam học của Harvard không chỉ tập trung vào lịch sử, ngôn ngữ mà còn bao quát nhiều lĩnh vực như kinh tế, kinh doanh, chính sách công, giáo dục, luật pháp...","source":"Tuổi Trẻ","time":"3 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/bo-truong-hoang-minh-son-1796892939648434106704-335-222-1052-1370-crop-17968930403111030654422.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_weird-46-viettel-gi-i-thi-u-8-s-n-ph-m-t-n-l-a-t","i":46,"title":"Viettel giới thiệu 8 sản phẩm tên lửa tại Triển lãm Quốc phòng quốc tế Việt Nam 2026","link":"https://tuoitre.vn/viettel-gioi-thieu-8-san-pham-ten-lua-tai-trien-lam-quoc-phong-quoc-te-viet-nam-2026-10026121007504893.htm","summary":"Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel) giới thiệu 8 sản phẩm tên lửa, trong đó có 4 sản phẩm lần đầu ra mắt. Những bước phát triển sau hai năm cho thấy năng lực tự nghiên cứu, chế tạo khí tài công nghệ cao của Việt ...","source":"Tuổi Trẻ","time":"4 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/10/vss01-17968647207531643118480-0-288-1620-2880-crop-1796864765293367595965.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_weird-47-gi-ram-v-ssd-c-th-l-n-nh-trong-12-th-ng","i":47,"title":"Giá RAM và SSD có thể lên đỉnh trong 12 tháng, một loại chip NAND giảm 8% trong tháng 11","link":"https://tinhte.vn/thread/gia-ram-va-ssd-co-the-len-dinh-trong-12-thang-mot-loai-chip-nand-giam-8-trong-thang-11.4199630/","summary":"Bloomberg đưa tin ngày 8/12 (giờ Mỹ) rằng giá chip nhớ có thể lên đỉnh trong vòng một năm tới, riêng giá chip NAND sẽ bắt đầu giảm sau 6 tháng, theo các nhà phân tích của ngân hàng đầu tư...","source":"Tinh Tế","time":"7 giờ trước","thumbnail":"https://photo2.tinhte.vn/data/attachment-files/2026/12/9154294_cover-ram-ssd-kingston-fury.jpg","hot":false,"ph":{"c1":"#2b3a67","c2":"#4a5fc1","ini":"TT","src":"Tinh Tế"}},{"id":"vn_weird-48-oppo-find-n7-l-di-n-thi-t-k-nh-iphone-du","i":48,"title":"OPPO Find N7 lộ diện: Thiết kế như iPhone Duo nhưng pin lớn hơn, camera xịn hơn","link":"https://genk.vn/oppo-find-n7-lo-dien-thiet-ke-nhu-iphone-duo-nhung-pin-lon-hon-camera-xin-hon-16526121018193541.chn","summary":"Mẫu gập màn hình rộng đầu tiên của OPPO được cho là dùng chip 2 nm và camera chính 200 MP.","source":"GenK","time":"47 phút trước","thumbnail":"https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/10/image20261210112443-3-0-908-1448-crop-17969018919631420329513.png","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}},{"id":"vn_weird-49-n-47-5-t-usd-t-l-n-s-ng-ipo-long-ch-u-m","i":49,"title":"Đón 47,5 tỷ USD từ làn sóng IPO, Long Châu, MoMo, Highlands Coffee góp mặt","link":"https://dantri.com.vn/kinh-doanh/don-475-ty-usd-tu-lan-song-ipo-long-chau-momo-highlands-coffee-gop-mat-20261210163731812.htm","summary":"(Dân trí) - Làn sóng IPO trị giá 47,5 tỷ USD giai đoạn 2027-2028 được kỳ vọng giúp chứng khoán Việt Nam giảm phụ thuộc vào nhóm ngân hàng, bất động sản.","source":"Dân Trí","time":"7 giờ trước","thumbnail":"https://cdnphoto.dantri.com.vn/RlwzBcnBZ8FHLRmf3FBiSd6tk70=/2026/10/02/chung-khoan-hai-long-3-cropped-1790877456571.jpg","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"DT","src":"Dân Trí"}},{"id":"vn_weird-50-t-t-c-ng-i-d-ng-iphone-ipad-ch-th-ng-b-o","i":50,"title":"Tất cả người dùng iPhone, iPad chú ý thông báo từ các ngân hàng","link":"https://genk.vn/tat-ca-nguoi-dung-iphone-ipad-chu-y-thong-bao-tu-cac-ngan-hang-165261210172420188.chn","summary":"Người dùng iPhone, iPad được khuyến cáo nâng cao cảnh giác, bởi thiết bị có thể bị xâm nhập và đánh cắp dữ liệu ngay cả khi không cài đặt ứng dụng lạ.","source":"GenK","time":"1 giờ trước","thumbnail":"https://genk.mediacdn.vn/zoom/465_290/139269124445442048/2026/12/9/nsa-hq-6392b480.jpg","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}}]}];
+const WEATHER = {"ok": true, "city": "TP. Hồ Chí Minh", "temp": 30, "feels": 34, "temp_max": 35, "temp_min": 27, "humidity": 63, "wind": 8, "desc": "Trời quang", "emoji": "☀️", "rain_prob": 16, "rain_mm": 0, "will_rain": false, "tips": [["🌞", "Thời tiết ấm, mặc thoáng mát"]]};
+const ARCHIVE = [{"date":"2026-12-10","label":"Thứ Năm, 10/12/2026","total":50},{"date":"2026-12-09","label":"Thứ Tư, 09/12/2026","total":50},{"date":"2026-12-08","label":"Thứ Ba, 08/12/2026","total":50},{"date":"2026-12-07","label":"Thứ Hai, 07/12/2026","total":50},{"date":"2026-12-06","label":"Chủ Nhật, 06/12/2026","total":48},{"date":"2026-12-05","label":"Thứ Bảy, 05/12/2026","total":48},{"date":"2026-12-04","label":"Thứ Sáu, 04/12/2026","total":50},{"date":"2026-12-03","label":"Thứ Năm, 03/12/2026","total":50},{"date":"2026-12-01","label":"Thứ Ba, 01/12/2026","total":50},{"date":"2026-11-30","label":"Thứ Hai, 30/11/2026","total":50},{"date":"2026-11-29","label":"Chủ Nhật, 29/11/2026","total":50},{"date":"2026-11-28","label":"Thứ Bảy, 28/11/2026","total":50},{"date":"2026-11-27","label":"Thứ Sáu, 27/11/2026","total":50},{"date":"2026-11-26","label":"Thứ Năm, 26/11/2026","total":50},{"date":"2026-11-25","label":"Thứ Tư, 25/11/2026","total":50},{"date":"2026-11-24","label":"Thứ Ba, 24/11/2026","total":49},{"date":"2026-11-23","label":"Thứ Hai, 23/11/2026","total":50},{"date":"2026-11-22","label":"Chủ Nhật, 22/11/2026","total":50},{"date":"2026-11-21","label":"Thứ Bảy, 21/11/2026","total":50},{"date":"2026-11-20","label":"Thứ Sáu, 20/11/2026","total":50},{"date":"2026-11-19","label":"Thứ Năm, 19/11/2026","total":50},{"date":"2026-11-18","label":"Thứ Tư, 18/11/2026","total":50},{"date":"2026-11-17","label":"Thứ Ba, 17/11/2026","total":50},{"date":"2026-11-16","label":"Thứ Hai, 16/11/2026","total":50},{"date":"2026-11-15","label":"Chủ Nhật, 15/11/2026","total":50},{"date":"2026-11-14","label":"Thứ Bảy, 14/11/2026","total":50},{"date":"2026-11-13","label":"Thứ Sáu, 13/11/2026","total":50},{"date":"2026-11-12","label":"Thứ Năm, 12/11/2026","total":50},{"date":"2026-11-11","label":"Thứ Tư, 11/11/2026","total":50},{"date":"2026-11-10","label":"Thứ Ba, 10/11/2026","total":50},{"date":"2026-11-09","label":"Thứ Hai, 09/11/2026","total":48},{"date":"2026-11-08","label":"Chủ Nhật, 08/11/2026","total":50},{"date":"2026-11-07","label":"Thứ Bảy, 07/11/2026","total":47},{"date":"2026-11-06","label":"Thứ Sáu, 06/11/2026","total":49},{"date":"2026-11-05","label":"Thứ Năm, 05/11/2026","total":49},{"date":"2026-11-04","label":"Thứ Tư, 04/11/2026","total":48},{"date":"2026-11-03","label":"Thứ Ba, 03/11/2026","total":49},{"date":"2026-11-02","label":"Thứ Hai, 02/11/2026","total":50},{"date":"2026-11-01","label":"Chủ Nhật, 01/11/2026","total":49},{"date":"2026-10-31","label":"Thứ Bảy, 31/10/2026","total":50},{"date":"2026-10-30","label":"Thứ Sáu, 30/10/2026","total":50},{"date":"2026-10-29","label":"Thứ Năm, 29/10/2026","total":46},{"date":"2026-10-28","label":"Thứ Tư, 28/10/2026","total":50},{"date":"2026-10-27","label":"Thứ Ba, 27/10/2026","total":48},{"date":"2026-10-26","label":"Thứ Hai, 26/10/2026","total":50},{"date":"2026-10-25","label":"Chủ Nhật, 25/10/2026","total":50},{"date":"2026-10-24","label":"Thứ Bảy, 24/10/2026","total":50},{"date":"2026-10-23","label":"Thứ Sáu, 23/10/2026","total":50},{"date":"2026-10-22","label":"Thứ Năm, 22/10/2026","total":49},{"date":"2026-10-21","label":"Thứ Tư, 21/10/2026","total":50},{"date":"2026-10-20","label":"Thứ Ba, 20/10/2026","total":50},{"date":"2026-10-19","label":"Thứ Hai, 19/10/2026","total":50},{"date":"2026-10-18","label":"Chủ Nhật, 18/10/2026","total":50},{"date":"2026-10-17","label":"Thứ Bảy, 17/10/2026","total":50},{"date":"2026-10-16","label":"Thứ Sáu, 16/10/2026","total":50},{"date":"2026-10-15","label":"Thứ Năm, 15/10/2026","total":50},{"date":"2026-10-14","label":"Thứ Tư, 14/10/2026","total":50},{"date":"2026-10-13","label":"Thứ Ba, 13/10/2026","total":50},{"date":"2026-10-12","label":"Thứ Hai, 12/10/2026","total":48},{"date":"2026-10-11","label":"Chủ Nhật, 11/10/2026","total":49}];
+const BASE = "../";
+
+const el = (s,r)=> (r||document).querySelector(s);
+const els = (s,r)=> [...(r||document).querySelectorAll(s)];
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c =>
+  ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+let state = { cat:"all", q:"", savedOnly:false, quick:false };
+const store = {
+  get(k,d){ try{ return JSON.parse(localStorage.getItem(k)) ?? d }catch(e){ return d } },
+  set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)) }catch(e){} }
+};
+let marks = new Set(store.get("bn_marks",[]));
+
+function toast(msg){
+  const t = el("#toast"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(t._x); t._x = setTimeout(()=>t.classList.remove("on"), 1900);
+}
+
+/* ── Giao diện sáng/tối ─────────────────────────────────── */
+(function(){
+  const saved = store.get("bn_theme", null);
+  const sys = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  document.documentElement.dataset.theme = saved || sys;
+})();
+el("#theme").onclick = () => {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  store.set("bn_theme", next);
+  el("#theme").textContent = next === "dark" ? "🌙" : "☀️";
+};
+el("#theme").textContent = document.documentElement.dataset.theme === "dark" ? "🌙" : "☀️";
+
+/* ── Thời tiết ──────────────────────────────────────────── */
+if (WEATHER && WEATHER.ok) {
+  el("#weather").innerHTML =
+    '<div class="weather"><div><div style="font-weight:700;font-size:15px">'+esc(WEATHER.city)+
+    '</div><div style="font-size:12.5px;color:var(--faint)">'+esc(WEATHER.desc)+
+    ' · Cảm giác '+esc(WEATHER.feels_like)+'° · Mưa '+esc(WEATHER.rain_prob)+'%</div></div>'+
+    '<div class="wtemp">'+esc(WEATHER.temp)+'°</div>'+
+    '<div class="wtips">'+(WEATHER.tips||[]).map(t=>'<span>'+esc(t)+'</span>').join("")+'</div></div>';
+}
+
+/* ── Chip lọc ───────────────────────────────────────────── */
+function buildChips(){
+  const c = el("#chips");
+  const all = '<button class="chip" data-cat="all" aria-pressed="true">🗞 Tất cả</button>';
+  c.innerHTML = all + DATA.map(s =>
+    '<button class="chip" data-cat="'+esc(s.key)+'" aria-pressed="false" style="--c:'+esc(s.accent)+'">'+
+    s.emoji+" "+esc(s.short)+'</button>').join("");
+  els(".chip", c).forEach(b => b.onclick = () => {
+    state.cat = b.dataset.cat;
+    els(".chip", c).forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    render();
+  });
+}
+
+/* ── Ô ảnh ──────────────────────────────────────────────── */
+function thumbHTML(a){
+  if (a.thumbnail) {
+    return '<img src="'+esc(a.thumbnail)+'" alt="" loading="lazy" decoding="async" '+
+           'onerror="this.parentNode.innerHTML=window.__ph(this.dataset.i)" data-i="'+a.i+'">';
+  }
+  return window.__ph(a.i);
+}
+window.__PH = {};
+window.__ph = i => {
+  const p = window.__PH[i] || {c1:"#2b3a67",c2:"#4a5fc1",ini:"TT",src:""};
+  return '<div class="ph" style="background:linear-gradient(135deg,'+p.c1+','+p.c2+')">'+
+         '<div><b>'+esc(p.ini)+'</b><span>'+esc(p.src)+'</span></div></div>';
+};
+
+/* ── Thẻ tin ────────────────────────────────────────────── */
+function cardHTML(a, accent){
+  const on = marks.has(a.id);
+  return '<article class="card" style="--c:'+esc(accent)+'" data-id="'+esc(a.id)+'">'+
+    '<a class="thumb" href="'+esc(a.link)+'" target="_blank" rel="noopener">'+thumbHTML(a)+
+      (a.hot ? '<span class="badge">HOT</span>' : '')+'</a>'+
+    '<div class="cbody">'+
+      '<a href="'+esc(a.link)+'" target="_blank" rel="noopener"><h4>'+esc(a.title)+'</h4></a>'+
+      (a.summary ? '<div class="sum">'+esc(a.summary)+'</div>' : '')+
+      '<div class="meta"><span>'+esc(a.source)+'</span><span class="dot">·</span><span class="dot">'+esc(a.time)+'</span>'+
+        '<span class="acts">'+
+          '<button class="act mark" aria-pressed="'+on+'" title="Lưu để đọc sau">🔖</button>'+
+          '<button class="act tts" title="Nghe đọc">🔊</button>'+
+          '<button class="act share" title="Chia sẻ">↗</button>'+
+        '</span>'+
+      '</div>'+
+    '</div></article>';
+}
+
+/* ── Điểm tin 60 giây ───────────────────────────────────── */
+function buildDigest(){
+  const picks = [];
+  DATA.forEach(s => s.articles.slice(0,2).forEach(a => picks.push([a, s])));
+  const top = picks.slice(0, 8);
+  el("#digest").innerHTML =
+    '<h3>⚡ ĐIỂM TIN 60 GIÂY</h3><p>Bận thì đọc đúng phần này là đủ nắm ngày hôm nay</p>'+
+    '<div class="dlist">'+ top.map(([a,s],i) =>
+      '<div class="ditem" style="--c:'+esc(s.accent)+'"><span class="dnum">'+(i+1)+'</span>'+
+      '<div><a href="'+esc(a.link)+'" target="_blank" rel="noopener"><div class="t">'+esc(a.title)+'</div></a>'+
+      '<div class="s">'+s.emoji+" "+esc(a.source)+'</div></div></div>').join("")+
+    '</div>'+
+    '<button class="stat" id="readall" style="margin-top:14px">🔊 Nghe toàn bộ điểm tin</button>';
+  el("#readall").onclick = () => speak(top.map(([a]) => a.title).join(". "), el("#readall"));
+}
+
+/* ── Render chính ───────────────────────────────────────── */
+function match(a){
+  if (state.savedOnly && !marks.has(a.id)) return false;
+  if (!state.q) return true;
+  const q = state.q.toLowerCase();
+  return (a.title+" "+(a.summary||"")+" "+a.source).toLowerCase().includes(q);
+}
+function render(){
+  let shown = 0;
+  const out = DATA.filter(s => state.cat === "all" || s.key === state.cat).map(s => {
+    const list = s.articles.filter(match);
+    if (!list.length) return "";
+    shown += list.length;
+    return '<section class="secthead" style="--c:'+esc(s.accent)+'">'+
+             '<span class="bar"></span><h3>'+s.emoji+" "+esc(s.name)+'</h3>'+
+             '<span class="n">'+list.length+' tin</span></section>'+
+           '<div class="grid">'+list.map(a => cardHTML(a, s.accent)).join("")+'</div>';
+  }).join("");
+  el("#sections").innerHTML = out;
+  el("#empty").hidden = shown > 0;
+  wireCards();
+}
+
+function wireCards(){
+  els(".card").forEach(card => {
+    const id = card.dataset.id;
+    const a = INDEX[id];
+    el(".mark", card).onclick = e => {
+      e.preventDefault();
+      marks.has(id) ? marks.delete(id) : marks.add(id);
+      store.set("bn_marks", [...marks]);
+      e.currentTarget.setAttribute("aria-pressed", String(marks.has(id)));
+      toast(marks.has(id) ? "Đã lưu tin" : "Đã bỏ lưu");
+    };
+    el(".share", card).onclick = async e => {
+      e.preventDefault();
+      const payload = { title: a.title, url: a.link };
+      if (navigator.share) { try { await navigator.share(payload) } catch(_){} }
+      else { try { await navigator.clipboard.writeText(a.link); toast("Đã copy link") } catch(_){ toast("Không copy được") } }
+    };
+    el(".tts", card).onclick = e => {
+      e.preventDefault();
+      speak(a.title + ". " + (a.summary || ""), e.currentTarget);
+    };
+  });
+}
+
+/* ── Đọc to ─────────────────────────────────────────────── */
+let speakingBtn = null;
+function speak(text, btn){
+  if (!("speechSynthesis" in window)) { toast("Trình duyệt không hỗ trợ đọc to"); return }
+  if (speechSynthesis.speaking) {
+    speechSynthesis.cancel();
+    if (speakingBtn) speakingBtn.classList.remove("speaking");
+    if (speakingBtn === btn) { speakingBtn = null; return }
+  }
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "vi-VN"; u.rate = 1.02;
+  u.onend = () => { btn.classList.remove("speaking"); speakingBtn = null };
+  btn.classList.add("speaking"); speakingBtn = btn;
+  speechSynthesis.speak(u);
+}
+
+/* ── Điều khiển ─────────────────────────────────────────── */
+let deb;
+el("#q").oninput = e => { clearTimeout(deb); deb = setTimeout(() => { state.q = e.target.value.trim(); render() }, 160) };
+el("#quick").onclick = e => {
+  state.quick = !state.quick;
+  document.body.classList.toggle("quick", state.quick);
+  e.currentTarget.setAttribute("aria-pressed", String(state.quick));
+};
+el("#saved").onclick = e => {
+  state.savedOnly = !state.savedOnly;
+  e.currentTarget.setAttribute("aria-pressed", String(state.savedOnly));
+  if (state.savedOnly && !marks.size) toast("Chưa lưu tin nào — bấm 🔖 trên thẻ tin");
+  render();
+};
+el("#arch").onclick = () => {
+  el("#days").innerHTML = ARCHIVE.length
+    ? ARCHIVE.map(d => '<a class="dayrow" href="'+BASE+'d/'+esc(d.date)+'.html"><span>'+
+        esc(d.label)+'</span><em>'+d.total+' tin</em></a>').join("")
+    : '<div style="color:var(--faint);font-size:13px">Chưa có bản lưu trữ nào.</div>';
+  el("#drawer").setAttribute("open","");
+};
+els("[data-close]").forEach(x => x.onclick = () => el("#drawer").removeAttribute("open"));
+addEventListener("keydown", e => {
+  if (e.key === "Escape") el("#drawer").removeAttribute("open");
+  if (e.key === "/" && document.activeElement !== el("#q")) { e.preventDefault(); el("#q").focus() }
+});
+
+/* ── Khởi động ──────────────────────────────────────────── */
+const INDEX = {};
+DATA.forEach(s => s.articles.forEach(a => {
+  INDEX[a.id] = a;
+  window.__PH[a.i] = a.ph;
+}));
+buildChips(); buildDigest(); render();
+
+if ("serviceWorker" in navigator) {
+  addEventListener("load", () => navigator.serviceWorker.register(BASE + "sw.js").catch(()=>{}));
+}
+</script>
+</body>
+</html>
