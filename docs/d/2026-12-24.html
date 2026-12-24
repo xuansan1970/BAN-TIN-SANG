@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BẢN TIN HẰNG NGÀY · 24/12/2026</title>
+<meta name="description" content="Bản tin tổng hợp Thứ Năm, 24/12/2026 — 50 tin chọn lọc từ hơn 40 nguồn báo chính thống.">
+<meta name="theme-color" content="#080b14">
+<meta property="og:title" content="BẢN TIN HẰNG NGÀY · 24/12/2026">
+<meta property="og:description" content="50 tin chọn lọc sáng Thứ Năm, 24/12/2026">
+<meta property="og:type" content="website">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.png">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --bg:#080b14; --surface:#11162a; --surface2:#1a2138; --line:#252d47;
+  --text:#f1f5f9; --muted:#94a3b8; --faint:#64748b;
+  --brand:#4f8cff; --brand2:#a78bfa;
+  --shadow:0 10px 30px rgba(0,0,0,.45);
+  --radius:16px;
+  --font:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif;
+}
+html[data-theme=light]{
+  --bg:#f6f7fb; --surface:#ffffff; --surface2:#eef1f8; --line:#dfe4f0;
+  --text:#0f172a; --muted:#51607a; --faint:#7c8aa3;
+  --shadow:0 10px 28px rgba(15,23,42,.10);
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);
+  line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+
+/* ── Thanh trên cùng ─────────────────────────────────────── */
+.topbar{position:sticky;top:0;z-index:50;backdrop-filter:saturate(160%) blur(14px);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);
+  background:color-mix(in srgb,var(--bg) 82%,transparent);
+  border-bottom:1px solid var(--line)}
+.rainbow{height:3px;background:linear-gradient(90deg,#ff5470,#fbbf24,#34d399,#22d3ee,#a78bfa)}
+.tb-in{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.logo{width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand2));
+  display:grid;place-items:center;font-size:17px}
+.brand h1{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.2px;white-space:nowrap}
+.brand small{display:block;font-size:11px;font-weight:500;color:var(--faint);letter-spacing:.2px}
+.search{flex:1 1 240px;min-width:170px;position:relative}
+.search input{width:100%;padding:10px 14px 10px 38px;border-radius:99px;
+  background:var(--surface2);border:1px solid var(--line);color:var(--text);
+  font-size:14px;outline:none;transition:border-color .18s,box-shadow .18s}
+.search input:focus{border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 22%,transparent)}
+.search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.5}
+.tools{display:flex;gap:7px;flex:0 0 auto}
+.icobtn{width:38px;height:38px;border-radius:11px;background:var(--surface2);
+  border:1px solid var(--line);display:grid;place-items:center;font-size:15px;
+  transition:transform .16s,background .16s,border-color .16s}
+.icobtn:hover{transform:translateY(-2px);border-color:var(--brand)}
+.icobtn[aria-pressed=true]{background:linear-gradient(135deg,var(--brand),var(--brand2));
+  border-color:transparent;color:#fff}
+
+/* ── Chip lọc ────────────────────────────────────────────── */
+.chips{display:flex;gap:8px;padding:2px 0 12px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;padding:8px 14px;border-radius:99px;font-size:13px;font-weight:600;
+  background:var(--surface2);border:1px solid var(--line);color:var(--muted);
+  transition:transform .16s,color .16s,border-color .16s}
+.chip:hover{transform:translateY(-1px);color:var(--text)}
+.chip[aria-pressed=true]{color:#07101f;border-color:transparent;
+  background:var(--c,var(--brand))}
+html[data-theme=light] .chip[aria-pressed=true]{color:#fff}
+
+/* ── Hero ────────────────────────────────────────────────── */
+.hero{padding:26px 0 6px}
+.hero h2{margin:0;font-size:clamp(26px,5vw,40px);font-weight:800;letter-spacing:-1px;line-height:1.1}
+.hero .sub{margin-top:9px;color:var(--faint);font-size:14px}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.stat{padding:7px 13px;border-radius:99px;background:var(--surface2);
+  border:1px solid var(--line);font-size:12px;font-weight:600}
+.weather{margin-top:18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;
+  padding:16px 18px;border-radius:var(--radius);background:var(--surface);
+  border:1px solid var(--line)}
+.wtemp{font-size:32px;font-weight:800;background:linear-gradient(135deg,#7dd3fc,#a78bfa);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.wtips{display:flex;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
+.wtips span{padding:5px 10px;border-radius:8px;background:var(--surface2)}
+
+/* ── Điểm tin 60 giây ────────────────────────────────────── */
+.digest{margin:26px 0 8px;padding:20px;border-radius:var(--radius);
+  background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
+.digest h3{margin:0 0 4px;font-size:15px;font-weight:800;letter-spacing:.4px}
+.digest p{margin:0 0 14px;font-size:12.5px;color:var(--faint)}
+.dlist{display:grid;gap:2px}
+.ditem{display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--line);align-items:flex-start}
+.ditem:first-child{border-top:0}
+.dnum{flex:0 0 auto;width:23px;height:23px;border-radius:7px;font-size:12px;font-weight:800;
+  display:grid;place-items:center;color:#07101f;background:var(--c,var(--brand))}
+.ditem .t{font-size:14.5px;font-weight:600;line-height:1.45}
+.ditem .s{margin-top:3px;font-size:11.5px;font-weight:600;color:var(--c,var(--brand))}
+
+/* ── Lưới tin ────────────────────────────────────────────── */
+.secthead{display:flex;align-items:center;gap:12px;margin:34px 0 16px}
+.secthead .bar{width:4px;height:22px;border-radius:99px;background:var(--c,var(--brand))}
+.secthead h3{margin:0;font-size:19px;font-weight:800;letter-spacing:-.3px}
+.secthead .n{margin-left:auto;font-size:12px;font-weight:700;color:var(--c,var(--brand))}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.card{position:relative;display:flex;flex-direction:column;border-radius:var(--radius);
+  background:var(--surface);border:1px solid var(--line);overflow:hidden;
+  transition:transform .2s cubic-bezier(.2,.8,.3,1),border-color .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--c,var(--brand)) 55%,var(--line));
+  box-shadow:var(--shadow)}
+.thumb{position:relative;aspect-ratio:16/9;background:var(--surface2);overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .45s cubic-bezier(.2,.8,.3,1)}
+.card:hover .thumb img{transform:scale(1.05)}
+.ph{width:100%;height:100%;display:grid;place-items:center;text-align:center;color:#fff}
+.ph b{display:block;font-size:26px;font-weight:800;letter-spacing:1px;opacity:.94}
+.ph span{display:block;margin-top:3px;font-size:11px;font-weight:600;opacity:.62}
+.badge{position:absolute;left:10px;top:10px;padding:5px 10px;border-radius:99px;
+  font-size:11px;font-weight:700;color:#07101f;background:var(--c,var(--brand))}
+.cbody{padding:14px 15px 12px;display:flex;flex-direction:column;flex:1}
+.cbody h4{margin:0;font-size:15px;font-weight:650;line-height:1.42}
+.cbody .sum{margin-top:8px;font-size:13px;color:var(--muted);line-height:1.55;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.meta{margin-top:auto;padding-top:12px;display:flex;align-items:center;gap:8px;
+  font-size:11.5px;font-weight:600;color:var(--c,var(--brand))}
+.meta .dot{color:var(--faint);font-weight:400}
+.acts{display:flex;gap:4px;margin-left:auto}
+.act{width:29px;height:29px;border-radius:8px;display:grid;place-items:center;
+  font-size:13px;color:var(--faint);background:var(--surface2);
+  transition:color .16s,transform .16s}
+.act:hover{transform:translateY(-2px);color:var(--text)}
+.act[aria-pressed=true]{color:#fbbf24}
+.act.speaking{color:#34d399}
+
+/* ── Chế độ 5 phút ───────────────────────────────────────── */
+body.quick .grid,body.quick .secthead{display:none}
+body.quick .digest{margin-top:20px}
+body.quick .quickonly{display:block}
+.quickonly{display:none}
+.quickmsg{margin:20px 0;padding:16px 18px;border-radius:var(--radius);
+  background:var(--surface);border:1px dashed var(--line);color:var(--muted);font-size:13.5px}
+
+.empty{padding:60px 20px;text-align:center;color:var(--faint)}
+.empty b{display:block;font-size:17px;color:var(--text);margin-bottom:6px}
+
+/* ── Ngăn kéo lưu trữ ────────────────────────────────────── */
+.drawer{position:fixed;inset:0;z-index:80;display:none}
+.drawer[open]{display:block}
+.drawer .scrim{position:absolute;inset:0;background:rgba(4,7,15,.6);backdrop-filter:blur(3px)}
+.drawer .panel{position:absolute;right:0;top:0;bottom:0;width:min(340px,86vw);
+  background:var(--surface);border-left:1px solid var(--line);padding:22px;overflow-y:auto;
+  animation:slide .24s cubic-bezier(.2,.8,.3,1)}
+@keyframes slide{from{transform:translateX(24px);opacity:.4}to{transform:none;opacity:1}}
+.drawer h3{margin:0 0 14px;font-size:16px;font-weight:800}
+.dayrow{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;
+  border-radius:11px;background:var(--surface2);margin-bottom:8px;font-size:13.5px;font-weight:600}
+.dayrow:hover{outline:1px solid var(--brand)}
+.dayrow em{font-style:normal;color:var(--faint);font-weight:500;font-size:12px}
+
+footer{margin:48px 0 40px;padding-top:22px;border-top:1px solid var(--line);
+  text-align:center;color:var(--faint);font-size:12.5px}
+footer b{color:var(--muted)}
+
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;
+  padding:11px 20px;border-radius:99px;background:var(--text);color:var(--bg);
+  font-size:13px;font-weight:650;z-index:99;pointer-events:none;
+  transition:opacity .22s,transform .22s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:640px){
+  .brand small{display:none}
+  .hero{padding-top:18px}
+  .grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="rainbow"></div>
+  <div class="wrap">
+    <div class="tb-in">
+      <a class="brand" href="../index.html">
+        <span class="logo">📰</span>
+        <span><h1>BẢN TIN HẰNG NGÀY</h1><small>Thứ Năm, 24/12/2026</small></span>
+      </a>
+      <div class="search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+          <circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+        <input id="q" type="search" placeholder="Tìm trong 50 tin hôm nay…" autocomplete="off">
+      </div>
+      <div class="tools">
+        <button class="icobtn" id="quick" aria-pressed="false" title="Chế độ đọc nhanh 5 phút">⚡</button>
+        <button class="icobtn" id="saved" aria-pressed="false" title="Tin đã lưu">🔖</button>
+        <button class="icobtn" id="arch" title="Xem lại các ngày trước">🗓</button>
+        <button class="icobtn" id="theme" title="Sáng / Tối">🌙</button>
+      </div>
+    </div>
+    <div class="chips" id="chips"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="hero">
+    <h2>Sáng nay có gì đáng đọc?</h2>
+    <div class="sub">Thứ Năm, 24/12/2026 · Tổng hợp tự động từ hơn 40 nguồn báo chính thống</div>
+    <div class="stats">
+      <span class="stat">📊 50 tin chọn lọc</span>
+      <span class="stat">✅ Link đã kiểm tra</span>
+      <span class="stat">🖼 100% có ảnh minh hoạ</span>
+      <span class="stat">🇻🇳 Ưu tiên Việt Nam</span>
+    </div>
+    <div id="weather"></div>
+  </section>
+
+  <section class="digest" id="digest"></section>
+  <div class="quickmsg quickonly">Đang ở <b>chế độ đọc nhanh</b> — chỉ hiện điểm tin quan trọng nhất. Bấm ⚡ lần nữa để xem đầy đủ.</div>
+
+  <div id="sections"></div>
+  <div class="empty" id="empty" hidden><b>Không tìm thấy tin nào</b>Thử từ khoá khác hoặc bỏ bớt bộ lọc.</div>
+</main>
+
+<footer class="wrap">
+  <div><b>BẢN TIN HẰNG NGÀY</b> · cập nhật 11:15 24/12/2026</div>
+  <div style="margin-top:6px">Tự động tổng hợp mỗi sáng · Mọi liên kết đều đã được kiểm tra trước khi đăng</div>
+</footer>
+
+<div class="drawer" id="drawer">
+  <div class="scrim" data-close></div>
+  <div class="panel">
+    <h3>🗓 Xem lại các ngày trước</h3>
+    <div id="days"></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = [{"key":"vn_hot","name":"🔥 Tin Nóng & Xã Hội","short":"Tin nóng","emoji":"🔥","accent":"#ff5470","articles":[{"id":"vn_hot-1-b-tr-ng-ho-ng-minh-s-n-n-i-v-5-chuy-n-bi","i":1,"title":"Bộ trưởng Hoàng Minh Sơn nói về 5 chuyển biến của ngành giáo dục","link":"https://tuoitre.vn/bo-truong-hoang-minh-son-noi-ve-5-chuyen-bien-cua-nganh-giao-duc-100261224101149571.htm","summary":"Tại Hội nghị tổng kết công tác năm 2026 và triển khai nhiệm vụ trọng tâm năm 2027 của ngành giáo dục sáng 24-12, Bộ trưởng Hoàng Minh Sơn đã nêu 5 chuyển biến rõ nét nhất trong tư duy của ngành giáo dục.","source":"Tuổi Trẻ","time":"23 phút trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/1798081148634194191261943837349419105417918403780b61583d28777a4be4bffddd075f4fef3-17980812081231224685946-139-422-1321-2313-crop-17980846423321773331447.jpg","hot":true,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_hot-2-6-ng-y-ph-t-3-460-t-i-x-c-c-n-tp-hcm-vin","i":2,"title":"6 ngày phạt 3.460 tài xế có cồn ở TP.HCM: Vin cớ 'nhà gần, chưa say', nhận ngay biên bản","link":"https://tuoitre.vn/6-ngay-phat-3460-tai-xe-co-con-o-tphcm-vin-co-nha-gan-chua-say-nhan-ngay-bien-ban-100261222204715121.htm","summary":"Nghĩ nhà gần, uống chưa say, vẫn đủ tỉnh táo để chạy xe hoặc nhiều lần nhậu xong tự lái về nhà mà chưa gặp sự cố,… là những suy nghĩ chủ quan khiến nhiều người tiếp tục vi phạm nồng độ cồn, bất chấp nguy cơ tai nạn và mức xử phạt nghiêm khắc.","source":"Tuổi Trẻ","time":"1 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/nong-do-1798080983002891525854-45-115-1115-1827-crop-1798081033359319102226.jpeg","hot":true,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_hot-3-c-o-m-a-ng-a-gi-y-c-a-ng-i-n-ng-d-n-qua","i":3,"title":"Độc đáo múa ngựa giấy của người Nùng Dín qua bộ ảnh giải nhất của Lê Ngọc Huy","link":"https://tuoitre.vn/doc-dao-mua-ngua-giay-cua-nguoi-nung-din-qua-bo-anh-giai-nhat-cua-le-ngoc-huy-100261224075131884.htm","summary":"Bộ ảnh rực rỡ sắc màu cho thấy một nét đẹp văn hóa độc đáo và lạ chụp điệu múa ngựa giấy của người Nùng Dín ở Lào Cai đã giúp nhiếp ảnh gia Lê Ngọc Huy giành giải nhất một cuộc thi ảnh nghệ thuật.","source":"Tuổi Trẻ","time":"1 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/dji202505181654010514d-hdr-copy-2-17980246567631919784945-232-0-1512-2048-crop-1798073188640313510527.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_hot-4-ch-ng-kho-n-24-12-vn-index-s-p-xu-t-hi-n","i":4,"title":"Chứng khoán 24-12: VN-Index sắp xuất hiện nhịp hồi kỹ thuật?","link":"https://tuoitre.vn/chung-khoan-24-12-vn-index-sap-xuat-hien-nhip-hoi-ky-thuat-100261224080900734.htm","summary":"VN-Index đang đứng trước khả năng hồi phục kỹ thuật khi áp lực bán có dấu hiệu suy yếu. Tuy nhiên dòng tiền vẫn chưa cho thấy sự đồng thuận.","source":"Tuổi Trẻ","time":"2 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/qdi6454-1798074145780210951995.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_hot-5-t-ng-th-ng-trump-k-o-lu-t-n-ng-nghi-p-m","i":5,"title":"Tổng thống Trump ký đạo luật nông nghiệp mới đầu tiên kể từ năm 2018","link":"https://tuoitre.vn/tong-thong-trump-ky-dao-luat-nong-nghiep-moi-dau-tien-ke-tu-nam-2018-100261224081316268.htm","summary":"Đạo luật trị giá 1.400 tỉ USD sẽ mang lại sự ổn định về chính sách cho nông dân Mỹ sau nhiều năm chật vật.","source":"Tuổi Trẻ","time":"2 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/afp202612232311439353v1highrespresidenttrumpholdsmadeinamericagrowninameri-1798073668325551753236-58-0-1658-2560-crop-17980737982501971074875.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_hot-6-b-tr-ng-gi-o-d-c-ch-m-d-nh-t-x-y-tr-ng-t","i":6,"title":"Bộ trưởng Giáo dục: Chậm dành đất xây trường, trẻ vẫn thiếu chỗ học","link":"https://tienphong.vn/bo-truong-giao-duc-cham-danh-dat-xay-truong-tre-van-thieu-cho-hoc-post1905864.tpo","summary":"Tại Hội nghị tổng kết năm 2026, triển khai nhiệm vụ năm 2027 sáng 24/12, Bộ trưởng GD&amp;ĐT Hoàng Minh Sơn nhấn mạnh yêu cầu đổi mới tư duy giáo dục, từ lo đủ trường lớp sang bảo đảm cơ hội học tập công bằng, có chất lượng Bộ trưởng Hoàng Minh Sơn nói về chính sách tiền lương...","source":"Tiền Phong","time":"7 giờ trước","thumbnail":"https://cdn.tienphong.vn/images/vfxVTqNZg61oqW4AULbiywLKPTaYk1Hr42AKt1G61Fe5eSnLngFnzA6cJUIU3xaz/img.jpg.webp","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"TP","src":"Tiền Phong"}},{"id":"vn_hot-7-v-sao-google-antigravity-c-th-r-t-ng-n-t","i":7,"title":"Vì sao Google Antigravity có thể rút ngắn tuổi thọ ổ SSD?","link":"https://thanhnien.vn/vi-sao-google-antigravity-co-the-rut-ngan-tuoi-tho-o-ssd-185261224101416851.htm","summary":"Phần mềm lập trình Antigravity do Gemini vận hành từng bị ghi nhận ngốn khoảng 20% tuổi thọ một ổ SDD mới mua vài tháng.","source":"Thanh Niên","time":"7 giờ trước","thumbnail":"https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/tnw-antigravity-1798082957545994190432-24-0-992-1548-crop-1798083067129755442131.jpg","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"TN","src":"Thanh Niên"}},{"id":"vn_hot-8-h-c-th-i-lan-tp-hcm-l-n-k-ho-ch-m-outlet","i":8,"title":"Học Thái Lan, TP.HCM lên kế hoạch mở outlet","link":"https://cafebiz.vn/hoc-thai-lan-tphcm-len-ke-hoach-mo-outlet-176261224104118574.chn","summary":"UBND TP.HCM vừa có văn bản chỉ đạo triển khai kết quả khảo sát, học tập kinh nghiệm phát triển mô hình Outlet tại Thái Lan năm 2026, nhằm cụ thể hóa cơ chế, chính sách, thu hút đầu tư và từng bước hình thành mô hình outlet gắn với dịch vụ tổng hợp trên địa bàn.","source":"Cafebiz","time":"34 phút trước","thumbnail":"https://cafebiz.cafebizcdn.vn/162123310254002176/2026/12/24/image-1798083616710-17980836175922073927967.jpg","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"CA","src":"Cafebiz"}},{"id":"vn_hot-9-21-n-m-g-p-ng-i-vi-t-b-ng-ch-n-ch-ng-tra","i":9,"title":"21 năm gập người viết bằng chân, chàng trai không tay vẫn học lên tiến sĩ lượng tử","link":"https://cafebiz.vn/21-nam-gap-nguoi-viet-bang-chan-chang-trai-khong-tay-van-hoc-len-tien-si-luong-tu-176261224104156214.chn","summary":"Tai nạn điện cao thế cướp mất hai tay từ năm lớp 2, Vương Hải Cảng mất 21 năm dùng đôi chân đi học, lập trình và nghiên cứu thông tin lượng tử. Sáng 20/12/2026, anh đứng trên bục Đại học Công nghệ Thái Nguyên, giẫm bàn phím dưới sàn hoàn thành buổi bảo vệ sơ bộ luận án tiến sĩ.","source":"Cafebiz","time":"35 phút trước","thumbnail":"https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/24/geminigeneratedimage76a67b20ded8d099-17980836080151262638061-0-103-1512-2522-crop-1798083638960940732769.png","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"CA","src":"Cafebiz"}},{"id":"vn_hot-10-t-ch-v-n-s-khai-n-s-n-ch-i-t-i-ch-nh-to","i":10,"title":"Từ ‘chợ’ vốn sơ khai đến sân chơi tài chính toàn cầu","link":"https://cafebiz.vn/tu-cho-von-so-khai-den-san-choi-tai-chinh-toan-cau-176261224093955842.chn","summary":"Từ 2 cổ phiếu đầu tiên năm 2000, thị trường chứng khoán Việt Nam đã vươn mình thành thị trường vốn hóa hàng trăm tỷ USD, với hàng nghìn doanh nghiệp và hàng triệu nhà đầu tư, từng bước nâng tầm chất lượng và hội nhập quốc tế.","source":"Cafebiz","time":"36 phút trước","thumbnail":"https://cafebiz.cafebizcdn.vn/162123310254002176/2026/12/24/30-nam-chung-khoan-viet-nam-ban-net-2-3085-1798079971748-1798079972108490778279.png","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"CA","src":"Cafebiz"}},{"id":"vn_hot-11-c-ng-ty-m-tri-n-khai-400-robot-h-nh-ng-i","i":11,"title":"Công ty Mỹ triển khai 400 robot hình người học rửa bát","link":"https://dantri.com.vn/dt360/cong-ty-my-trien-khai-400-robot-hinh-nguoi-hoc-rua-bat-20261224100815003.htm","summary":"(Dân trí) - Công ty robot Figure (Mỹ) vừa xây dựng cơ sở huấn luyện với 400 robot hình người Figure 03, chuyên thực hành rửa bát và xếp bát đĩa vào máy rửa tự động.","source":"Dân Trí","time":"7 giờ trước","thumbnail":"https://cdnphoto.dantri.com.vn/BX1GTiBrwn1b9liOBH5NjNWMLOU=/2026/12/24/400-robot-hinh-nguoi-hoc-rua-bat-lien-tuc-cropped-1798081302863.jpg","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"DT","src":"Dân Trí"}},{"id":"vn_hot-12-ph-t-hi-n-2-qu-n-ph-o-khi-o-t-trong-v-n","i":12,"title":"Phát hiện 2 quả đạn pháo khi đào đất trong vườn nhà dân ở Thái Nguyên","link":"https://tienphong.vn/phat-hien-2-qua-dan-phao-khi-dao-dat-trong-vuon-nha-dan-o-thai-nguyen-post1905849.tpo","summary":"Trong quá trình đào đất trong vườn, người dân bất ngờ phát hiện 2 vật thể lạ bằng kim loại, nghi là đạn pháo còn sót lại sau chiến tranh. Thủ tướng: Làm sạch ô nhiễm bom mìn vào dịp kỷ niệm 100 năm Quốc khánh Thủ tướng dự Hội nghị tổng kết Chương trình hành động khắc phục hậu ...","source":"Tiền Phong","time":"7 giờ trước","thumbnail":"https://cdn.tienphong.vn/images/vfxVTqNZg61oqW4AULbiy1F4FWonSXRaN7emBSpgeT7GckOaEBWoTv4ze9GJxgQp9V9NTPKR4Qw4MDxclzujKw/1000093398.jpg.webp","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"TP","src":"Tiền Phong"}}]},{"key":"vn_tech","name":"💻 Công Nghệ & AI","short":"Công nghệ","emoji":"💻","accent":"#22d3ee","articles":[{"id":"vn_tech-13-apple-d-n-ng-d-n-mi-ng-b-o-v-l-n-m-n-h-n","i":13,"title":"Apple dặn đừng dán miếng bảo vệ lên màn hình trong của iPhone Duo","link":"https://tinhte.vn/thread/apple-dan-dung-dan-mieng-bao-ve-len-man-hinh-trong-cua-iphone-duo.4203616/","summary":"Apple vừa đăng tài liệu hướng dẫn cách giữ gìn iPhone Duo và trong đó có một lời dặn khá rõ ràng là đừng dán miếng bảo vệ hay tấm film lên màn hình bên trong. Lý do Apple đưa ra là miếng dán làm...","source":"Tinh Tế","time":"7 giờ trước","thumbnail":"https://photo2.tinhte.vn/data/attachment-files/2026/12/9165743_cover-iphone-duo-hai-mau-star-white-night-sky.jpg","hot":false,"ph":{"c1":"#2b3a67","c2":"#4a5fc1","ini":"TT","src":"Tinh Tế"}},{"id":"vn_tech-14-m-y-d-v-t-ch-t-t-i-ghi-nh-n-t-n-hi-u-b-n","i":14,"title":"Máy dò vật chất tối ghi nhận tín hiệu bí ẩn chưa thể giải thích","link":"https://genk.vn/may-do-vat-chat-toi-ghi-nhan-tin-hieu-bi-an-chua-the-giai-thich-165261223144209151.chn","summary":"Một tia sáng bất thường mang năng lượng 248 keV xuất hiện trong thí nghiệm dưới lòng đất tại Mỹ. Hơn 3 năm sau, các nhà khoa học vẫn chưa xác định được nguyên nhân.","source":"GenK","time":"5 phút trước","thumbnail":"https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/23/photo-1798011678235-17980116804721202634058-0-15-1125-1815-crop-1798011706726578028500.jpeg","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}},{"id":"vn_tech-15-v-igrave-sao-google-antigravity-c-oacute","i":15,"title":"V&igrave; sao Google Antigravity c&oacute; thể r&uacute;t ngắn tuổi thọ ổ SSD?","link":"https://thanhnien.vn/vi-sao-google-antigravity-co-the-rut-ngan-tuoi-tho-o-ssd-185261224101416851.htm","summary":"Phần mềm lập tr&igrave;nh Antigravity do Gemini vận h&agrave;nh từng bị ghi nhận ngốn khoảng 20% tuổi thọ một ổ SDD mới mua v&agrave;i th&aacute;ng.","source":"Thanh Niên Công Nghệ","time":"7 giờ trước","thumbnail":"https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/tnw-antigravity-1798082957545994190432-24-0-992-1548-crop-1798083067129755442131.jpg","hot":false,"ph":{"c1":"#1f3d33","c2":"#3d8a6b","ini":"TN","src":"Thanh Niên Công Nghệ"}},{"id":"vn_tech-16-x-i-th-paper-launcher-m-n-h-nh-home-nh-t","i":16,"title":"Xài thử Paper Launcher: màn hình Home như tờ giấy, gợi nhớ Windows Phone, mời anh em trải nghiệm thử","link":"https://tinhte.vn/thread/xai-thu-paper-launcher-man-hinh-home-nhu-to-giay-goi-nho-windows-phone-moi-anh-em-trai-nghiem-thu.4203477/","summary":"Paper Launcher là launcher mình đang dùng trên chiếc Samsung Galaxy Z Fold8 Ultra và chỉ cần nhìn vào giao diện màn hình Home thì anh em sẽ thấy nó gợi nhớ tới hệ điều hành Windows Phone ngày xưa....","source":"Tinh Tế","time":"7 giờ trước","thumbnail":"https://photo2.tinhte.vn/data/attachment-files/2026/12/9165417_cover-paper-launcher-v6.jpg","hot":false,"ph":{"c1":"#2b3a67","c2":"#4a5fc1","ini":"TT","src":"Tinh Tế"}},{"id":"vn_tech-17-chi-c-m-y-t-nh-ng-mua-h-n-c-macbook-pro","i":17,"title":"Chiếc máy tính đáng mua hơn cả MacBook Pro","link":"https://genk.vn/chiec-may-tinh-dang-mua-hon-ca-macbook-pro-165261224021821255.chn","summary":"Với giá bán khoảng 33,5 triệu đồng, MacBook Air M5 13 inch sở hữu chip M5, RAM 16GB, SSD 512GB và thời lượng pin công bố lên tới 18 giờ. Đây là lựa chọn đáng cân nhắc hơn MacBook Pro đối với phần lớn người dùng không cần xử lý những tác vụ chuyên nghiệp nặng.","source":"GenK","time":"28 phút trước","thumbnail":"https://genk.mediacdn.vn/139269124445442048/2026/12/23/mba15m4case05-1798053345844-17980533460901775349572.jpeg","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}},{"id":"vn_tech-18-m-h-nh-openai-m-i-ang-khu-y-ng-ng-nh-gam","i":18,"title":"Mô hình OpenAI mới đang khuấy động ngành game thế nào","link":"https://vnexpress.net/mo-hinh-openai-moi-dang-khuay-dong-nganh-game-the-nao-5159415.html","summary":"Mô hình GPT-6.3 Astra mới của OpenAI giúp một người có thể tạo ra trò chơi 3D trong vài giờ thay vì một đội ngũ phát triển làm trong vài tuần.","source":"VnExpress Số Hóa","time":"7 giờ trước","thumbnail":"https://i1-vnexpress.vnecdn.net/2026/12/23/thumb-1798018744.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-kaWouneXz0WVr7joEqMEA","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"VS","src":"VnExpress Số Hóa"}},{"id":"vn_tech-19-k-nh-tiktok-12-3-tri-u-ng-i-theo-d-i-c-a","i":19,"title":"Kênh TikTok 12,3 triệu người theo dõi của Apple bỗng 'mất tên': Chuyện gì đã xảy ra?","link":"https://genk.vn/kenh-tiktok-123-trieu-nguoi-theo-doi-cua-apple-bong-mat-ten-chuyen-gi-da-xay-ra-165261224013421154.chn","summary":"Tên @apple chuyển sang một tài khoản trống, còn kênh chính thức của hãng mang chuỗi ký tự lạ trước khi được khôi phục.","source":"GenK","time":"53 phút trước","thumbnail":"https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/23/og-8098c2c8.jpg","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}},{"id":"vn_tech-20-apple-h-ng-d-n-c-ch-b-o-v-iphone-duo","i":20,"title":"Apple hướng dẫn cách bảo vệ iPhone Duo","link":"https://vnexpress.net/apple-huong-dan-cach-bao-ve-iphone-duo-5159482.html","summary":"Apple đăng tài liệu hướng dẫn chi tiết cách bảo vệ iPhone Duo, như không bóc lớp phủ chống chói hay khuyến cáo chi phí sửa chữa có thể lên gần 1.500 USD.","source":"VnExpress Số Hóa","time":"8 giờ trước","thumbnail":"https://i1-vnexpress.vnecdn.net/2026/12/23/dscf0083-1798033805-5720-1798033833.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JaF2btixT1o20cZvnVgJ6w","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"VS","src":"VnExpress Số Hóa"}},{"id":"vn_tech-21-a-g-p-t-n-l-a-l-m-n-n-k-t-ch-c-a-spacex","i":21,"title":"'Đũa' gắp tên lửa làm nên kỳ tích của SpaceX","link":"https://vnexpress.net/dua-gap-ten-lua-lam-nen-ky-tich-cua-spacex-5159513.html","summary":"Nhờ tháp phóng với đôi cánh tay cơ khí, còn gọi là \"đũa\", SpaceX bắt thành công cả hai tầng tên lửa Starship, tiến gần mục tiêu tái sử dụng hoàn toàn.","source":"VnExpress Số Hóa","time":"8 giờ trước","thumbnail":"https://i1-vnexpress.vnecdn.net/2026/12/24/duagap-1798080650-6107-1798080661.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=MZUOHLnuAM8VRVel8ks8Sw&t=image","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"VS","src":"VnExpress Số Hóa"}},{"id":"vn_tech-22-5-tr-m-s-c-b-n-ng-ch-n-m-2026-c-ng-su-t","i":22,"title":"5 trạm sạc để bàn đáng chú ý năm 2026: Công suất tới 500W, sạc nhiều laptop cùng lúc, giá từ hơn 1 triệu đồng","link":"https://genk.vn/5-tram-sac-de-ban-dang-chu-y-nam-2026-cong-suat-toi-500w-sac-nhieu-laptop-cung-luc-gia-tu-hon-1-trieu-dong-165261224020651268.chn","summary":"Các mẫu trạm sạc đến từ Anker, Ugreen và Baseus giúp giải phóng không gian bàn làm việc, tích hợp nhiều cổng USB-C, sạc không dây, màn hình theo dõi công suất và cả ổ cắm điện.","source":"GenK","time":"1 giờ trước","thumbnail":"https://genk.mediacdn.vn/139269124445442048/2026/12/23/chargeview240wdesktopchargersquare-1798052625795-17980526264091913946601.png","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}}]},{"key":"vn_economy","name":"📈 Kinh Tế & Thị Trường","short":"Kinh tế","emoji":"📈","accent":"#34d399","articles":[{"id":"vn_economy-23-tin-t-c-s-ng-24-12-m-t-doanh-nghi-p-tr-n","i":23,"title":"Tin tức sáng 24-12: Một doanh nghiệp trình cổ đông dự án nhà ở xã hội 38.400 tỉ đồng tại TP.HCM","link":"https://tuoitre.vn/tin-tuc-sang-24-12-mot-doanh-nghiep-trinh-co-dong-du-an-nha-o-xa-hoi-38400-ti-dong-tai-tphcm-100261223210633354.htm","summary":"Một số tin tức đáng chú ý: Một công ty của Shark Bình ngừng cung cấp dịch vụ; TP.HCM triển khai chính sách tín dụng hỗ trợ người chấp hành xong án phạt tù; Thúc tiến độ chọn nhà đầu tư bãi đỗ xe ngầm Lê Văn Tám...","source":"Tuổi Trẻ Kinh Tế","time":"5 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/67230-1798073422684327738374-412-207-1707-2280-crop-1798073460982734559090.jpg","hot":false,"ph":{"c1":"#123a4d","c2":"#1e6f8c","ini":"TT","src":"Tuổi Trẻ Kinh Tế"}},{"id":"vn_economy-24-h-c-th-i-lan-tp-hcm-l-n-k-ho-ch-m-outlet","i":24,"title":"Học Thái Lan, TP.HCM lên kế hoạch mở outlet","link":"https://cafebiz.vn/hoc-thai-lan-tphcm-len-ke-hoach-mo-outlet-176261224104118574.chn","summary":"UBND TP.HCM vừa có văn bản chỉ đạo triển khai kết quả khảo sát, học tập kinh nghiệm phát triển mô hình Outlet tại Thái Lan năm 2026, nhằm cụ thể hóa cơ chế, chính sách, thu hút đầu tư và từng bước hình thành mô hình outlet gắn với dịch vụ tổng hợp trên địa bàn.","source":"Cafebiz","time":"34 phút trước","thumbnail":"https://cafebiz.cafebizcdn.vn/162123310254002176/2026/12/24/image-1798083616710-17980836175922073927967.jpg","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"CA","src":"Cafebiz"}},{"id":"vn_economy-25-21-n-m-g-p-ng-i-vi-t-b-ng-ch-n-ch-ng-tra","i":25,"title":"21 năm gập người viết bằng chân, chàng trai không tay vẫn học lên tiến sĩ lượng tử","link":"https://cafebiz.vn/21-nam-gap-nguoi-viet-bang-chan-chang-trai-khong-tay-van-hoc-len-tien-si-luong-tu-176261224104156214.chn","summary":"Tai nạn điện cao thế cướp mất hai tay từ năm lớp 2, Vương Hải Cảng mất 21 năm dùng đôi chân đi học, lập trình và nghiên cứu thông tin lượng tử. Sáng 20/12/2026, anh đứng trên bục Đại học Công nghệ Thái Nguyên, giẫm bàn phím dưới sàn hoàn thành buổi bảo vệ sơ bộ luận án tiến sĩ.","source":"Cafebiz","time":"35 phút trước","thumbnail":"https://cafebiz.cafebizcdn.vn/zoom/700_438/162123310254002176/2026/12/24/geminigeneratedimage76a67b20ded8d099-17980836080151262638061-0-103-1512-2522-crop-1798083638960940732769.png","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"CA","src":"Cafebiz"}},{"id":"vn_economy-26-t-ch-v-n-s-khai-n-s-n-ch-i-t-i-ch-nh-to","i":26,"title":"Từ ‘chợ’ vốn sơ khai đến sân chơi tài chính toàn cầu","link":"https://cafebiz.vn/tu-cho-von-so-khai-den-san-choi-tai-chinh-toan-cau-176261224093955842.chn","summary":"Từ 2 cổ phiếu đầu tiên năm 2000, thị trường chứng khoán Việt Nam đã vươn mình thành thị trường vốn hóa hàng trăm tỷ USD, với hàng nghìn doanh nghiệp và hàng triệu nhà đầu tư, từng bước nâng tầm chất lượng và hội nhập quốc tế.","source":"Cafebiz","time":"36 phút trước","thumbnail":"https://cafebiz.cafebizcdn.vn/162123310254002176/2026/12/24/30-nam-chung-khoan-viet-nam-ban-net-2-3085-1798079971748-1798079972108490778279.png","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"CA","src":"Cafebiz"}},{"id":"vn_economy-27-m-trung-gia-h-n-th-a-thu-n-ng-ng-chi-n-t","i":27,"title":"Mỹ - Trung gia hạn thỏa thuận ngừng chiến thương mại thêm 6 tháng","link":"https://cafebiz.vn/my-trung-gia-han-thoa-thuan-ngung-chien-thuong-mai-them-6-thang-176261224093719851.chn","summary":"Chính quyền Tổng thống Donald Trump thông báo Mỹ và Trung Quốc nhất trí gia hạn thỏa thuận ngừng chiến thương mại thêm 6 tháng.","source":"Cafebiz","time":"52 phút trước","thumbnail":"https://cafebiz.cafebizcdn.vn/162123310254002176/2026/12/24/my-va-trung-1uoc-06531227-1798079811250-17980798116121773946584.png","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"CA","src":"Cafebiz"}},{"id":"vn_economy-28-facebook-b-t-ng-gi-c-c-p-nh-t-iphone-ch","i":28,"title":"Facebook bất ngờ giục cập nhật iPhone: Chỉ mở một trang web cũng có thể dính mã độc","link":"https://cafebiz.vn/facebook-bat-ngo-giuc-cap-nhat-iphone-chi-mo-mot-trang-web-cung-co-the-dinh-ma-doc-176261224090222566.chn","summary":"Cảnh báo mà nhiều người Việt đang thấy là thật, và việc cập nhật riêng ứng dụng Facebook không giúp được gì.","source":"Cafebiz","time":"1 giờ trước","thumbnail":"https://cafebiz.cafebizcdn.vn/162123310254002176/2026/12/24/meta-canh-bao-572c0ac4-1798077704449-17980777057331388294334.png","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"CA","src":"Cafebiz"}},{"id":"vn_economy-29-m-i-quan-h-c-ng-sinh-nhi-u-s-ng-ng-m-gi","i":29,"title":"Mối quan hệ \"cộng sinh\" nhiều sóng ngầm giữa Elon Musk và Jensen Huang","link":"https://dantri.com.vn/kinh-doanh/moi-quan-he-cong-sinh-nhieu-song-ngam-giua-elon-musk-va-jensen-huang-20261224091228590.htm","summary":"(Dân trí) - Trước mặt công chúng, tỷ phú Elon Musk hết lời bảo vệ giám đốc điều hành (CEO) Nvidia Jensen Huang. Nhưng phía sau hậu trường, cả hai không ít lần căng thẳng vì giá chip và bài toán tự chủ nguồn cung.","source":"Dân Trí Kinh Doanh","time":"8 giờ trước","thumbnail":"https://cdnphoto.dantri.com.vn/ev58jZn7_Amg9cfYvTduk74gVps=/2026/12/24/musk-huang-cropped-1798077951566.jpg","hot":false,"ph":{"c1":"#42301c","c2":"#a06a32","ini":"DT","src":"Dân Trí Kinh Doanh"}},{"id":"vn_economy-30-h-a-ki-p-sau-v-n-c-g-ng-tr-n-b-n-n-n-o-i","i":30,"title":"Hứa kiếp sau vẫn cố gắng trả nợ, bản án nào đối với Shark Thuỷ?","link":"https://cafebiz.vn/hua-kiep-sau-van-co-gang-tra-no-ban-an-nao-doi-voi-shark-thuy-176261224093208762.chn","summary":"Shark Thủy thừa nhận sai phạm tại hệ sinh thái Egroup, xin nhận toàn bộ trách nhiệm và mong có cơ hội khắc phục hậu quả cho 10.123 nhà đầu tư. Tuy nhiên, với cáo buộc chiếm đoạt 8.459 tỷ đồng, Shark Thủy mới khắc phục được hơn 2 tỷ đồng và “kêu” hết tiền, “hẹn kiếp sau và kiếp...","source":"Cafebiz","time":"1 giờ trước","thumbnail":"https://cdn.tienphong.vn/images/cuRSXpGCiG6fk-8yvFkY2lZilsEzzuVWcm210PYRoS8jwgVx6BusVkbcGXhk0hwx4WV3-TQ0RkXAcA1GVO8mlif9dtl2B5Sf-Lo8PeWZYzU/screen-shot-2026-12-04-at-191606.png.avif","hot":false,"ph":{"c1":"#3b2f63","c2":"#6d4aa8","ini":"CA","src":"Cafebiz"}}]},{"key":"vn_science","name":"🔬 Khoa Học & Khám Phá","short":"Khoa học","emoji":"🔬","accent":"#c084fc","articles":[{"id":"vn_science-31-m-h-nh-openai-m-i-ang-khu-y-ng-ng-nh-gam","i":31,"title":"Mô hình OpenAI mới đang khuấy động ngành game thế nào","link":"https://vnexpress.net/mo-hinh-openai-moi-dang-khuay-dong-nganh-game-the-nao-5159415.html","summary":"Mô hình GPT-6.3 Astra mới của OpenAI giúp một người có thể tạo ra trò chơi 3D trong vài giờ thay vì một đội ngũ phát triển làm trong vài tuần.","source":"VnExpress Khoa Học","time":"7 giờ trước","thumbnail":"https://i1-vnexpress.vnecdn.net/2026/12/23/thumb-1798018744.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=-kaWouneXz0WVr7joEqMEA","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"VK","src":"VnExpress Khoa Học"}},{"id":"vn_science-32-apple-h-ng-d-n-c-ch-b-o-v-iphone-duo","i":32,"title":"Apple hướng dẫn cách bảo vệ iPhone Duo","link":"https://vnexpress.net/apple-huong-dan-cach-bao-ve-iphone-duo-5159482.html","summary":"Apple đăng tài liệu hướng dẫn chi tiết cách bảo vệ iPhone Duo, như không bóc lớp phủ chống chói hay khuyến cáo chi phí sửa chữa có thể lên gần 1.500 USD.","source":"VnExpress Khoa Học","time":"8 giờ trước","thumbnail":"https://i1-vnexpress.vnecdn.net/2026/12/23/dscf0083-1798033805-5720-1798033833.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=JaF2btixT1o20cZvnVgJ6w","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"VK","src":"VnExpress Khoa Học"}},{"id":"vn_science-33-a-g-p-t-n-l-a-l-m-n-n-k-t-ch-c-a-spacex","i":33,"title":"'Đũa' gắp tên lửa làm nên kỳ tích của SpaceX","link":"https://vnexpress.net/dua-gap-ten-lua-lam-nen-ky-tich-cua-spacex-5159513.html","summary":"Nhờ tháp phóng với đôi cánh tay cơ khí, còn gọi là \"đũa\", SpaceX bắt thành công cả hai tầng tên lửa Starship, tiến gần mục tiêu tái sử dụng hoàn toàn.","source":"VnExpress Khoa Học","time":"8 giờ trước","thumbnail":"https://i1-vnexpress.vnecdn.net/2026/12/24/duagap-1798080650-6107-1798080661.gif?w=1200&h=0&q=100&dpr=1&fit=crop&s=MZUOHLnuAM8VRVel8ks8Sw&t=image","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"VK","src":"VnExpress Khoa Học"}},{"id":"vn_science-34-nh-ng-vi-n-ng-t-ng-gi-p-th-gi-i-ch-ng-b","i":34,"title":"Những viên đường từng giúp thế giới chống bệnh bại liệt","link":"https://vnexpress.net/nhung-vien-duong-tung-giup-the-gioi-chong-benh-bai-liet-5158726.html","summary":"Những năm 1960, người dân Mỹ đến các trường học vào Chủ nhật để ăn viên đường chứa vaccine, góp phần ngăn chặn căn bệnh bại liệt.","source":"VnExpress Sức Khỏe","time":"9 giờ trước","thumbnail":"https://i1-suckhoe.vnecdn.net/2026/12/22/25791-lores-ok-1797906353-4871-1797906627.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=7La1-Ns3C4H0yuzbmA5erA","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"VS","src":"VnExpress Sức Khỏe"}},{"id":"vn_science-35-hai-v-ch-ng-ng-c-kh-co-do-t-than-trong-p","i":35,"title":"Hai vợ chồng ngộ độc khí CO do đốt than trong phòng kín","link":"https://vnexpress.net/hai-vo-chong-ngo-doc-khi-co-do-dot-than-trong-phong-kin-5159535.html","summary":"Đốt than hoa nướng thịt trong phòng kín rồi ngủ qua đêm, hai vợ chồng 41 tuổi bị ngộ độc khí CO, hôn mê, suy tim cấp, trong đó một người nhồi máu não.","source":"VnExpress Sức Khỏe","time":"9 giờ trước","thumbnail":"https://i1-suckhoe.vnecdn.net/2026/12/24/1-1798073142-7370-1798073180.jpg?w=1200&h=0&q=100&dpr=1&fit=crop&s=wl8ykAu6nggQUkepW4p7-g","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"VS","src":"VnExpress Sức Khỏe"}},{"id":"vn_science-36-ng-i-vi-t-chi-ti-n-g-p-i-cho-ng-d-ng-ai","i":36,"title":"Người Việt chi tiền gấp đôi cho ứng dụng AI năm 2026","link":"https://vnexpress.net/nguoi-viet-chi-tien-gap-doi-cho-ung-dung-ai-nam-2026-5159492.html","summary":"Người Việt chi khoảng 36,2 triệu USD cho các ứng dụng AI tạo sinh năm nay, gấp hai lần năm ngoái, trong đó gần một nửa dành cho ChatGPT.","source":"VnExpress Khoa Học","time":"9 giờ trước","thumbnail":"https://i1-vnexpress.vnecdn.net/2026/12/23/ai-vie-t-nam-1798043808-8922-1798044098.png?w=1200&h=0&q=100&dpr=1&fit=crop&s=Mtu-882VvNIG-UG9ZCXH2Q","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"VK","src":"VnExpress Khoa Học"}},{"id":"vn_science-37-vaccine-ph-i-h-p-l-ch-n-b-o-v-giai-o-n-u","i":37,"title":"Vaccine phối hợp, lá chắn bảo vệ giai đoạn đầu đời của trẻ","link":"https://dantri.com.vn/suc-khoe/vaccine-phoi-hop-la-chan-bao-ve-giai-doan-dau-doi-cua-tre-20261223095959356.htm","summary":"(Dân trí) - Từ những tháng đầu đời, trẻ có thể được phòng nhiều bệnh truyền nhiễm trong một mũi tiêm. Để chọn vaccine phù hợp cho con, cha mẹ cần hiểu rõ về công nghệ, phạm vi phòng bệnh và lịch tiêm của từng loại.","source":"Dân Trí Sức Khỏe","time":"10 giờ trước","thumbnail":"https://cdnphoto.dantri.com.vn/Ho8N979Zx3HP99IxPbroARCczwE=/2026/12/23/1-1797994590194.jpg","hot":false,"ph":{"c1":"#2a2f4a","c2":"#5b6494","ini":"DT","src":"Dân Trí Sức Khỏe"}}]},{"key":"vn_world","name":"🌍 Tin Thế Giới","short":"Thế giới","emoji":"🌍","accent":"#60a5fa","articles":[{"id":"vn_world-38-t-ng-th-ng-trump-k-o-lu-t-n-ng-nghi-p-m","i":38,"title":"Tổng thống Trump ký đạo luật nông nghiệp mới đầu tiên kể từ năm 2018","link":"https://tuoitre.vn/tong-thong-trump-ky-dao-luat-nong-nghiep-moi-dau-tien-ke-tu-nam-2018-100261224081316268.htm","summary":"Đạo luật trị giá 1.400 tỉ USD sẽ mang lại sự ổn định về chính sách cho nông dân Mỹ sau nhiều năm chật vật.","source":"Tuổi Trẻ Thế Giới","time":"2 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/afp202612232311439353v1highrespresidenttrumpholdsmadeinamericagrowninameri-1798073668325551753236-58-0-1658-2560-crop-17980737982501971074875.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ Thế Giới"}},{"id":"vn_world-39-tin-t-c-th-gi-i-24-12-m-trung-gi-nguy-n","i":39,"title":"Tin tức thế giới 24-12: Mỹ, Trung giữ nguyên thuế quan thêm 6 tháng; Liên hợp quốc chọn lãnh đạo tạm quyền","link":"https://tuoitre.vn/tin-tuc-the-gioi-24-12-my-trung-giu-nguyen-thue-quan-them-6-thang-lien-hop-quoc-chon-lanh-dao-tam-quyen-100261224060355849.htm","summary":"Liên hợp quốc bổ nhiệm lãnh đạo tạm quyền thay ông Guterres từ đầu năm 2027; Nga - Ukraine bắt đầu ngừng bắn dịp Giáng sinh.","source":"Tuổi Trẻ Thế Giới","time":"4 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/afp20261215e2mb6rhv2highres776603215-17980659461791903324835-217-291-1633-2555-crop-1798072948793194597122.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ Thế Giới"}},{"id":"vn_world-40-c-ng-ty-m-tri-n-khai-400-robot-h-nh-ng-i","i":40,"title":"Công ty Mỹ triển khai 400 robot hình người học rửa bát","link":"https://dantri.com.vn/dt360/cong-ty-my-trien-khai-400-robot-hinh-nguoi-hoc-rua-bat-20261224100815003.htm","summary":"(Dân trí) - Công ty robot Figure (Mỹ) vừa xây dựng cơ sở huấn luyện với 400 robot hình người Figure 03, chuyên thực hành rửa bát và xếp bát đĩa vào máy rửa tự động.","source":"Dân Trí Thế Giới","time":"7 giờ trước","thumbnail":"https://cdnphoto.dantri.com.vn/BX1GTiBrwn1b9liOBH5NjNWMLOU=/2026/12/24/400-robot-hinh-nguoi-hoc-rua-bat-lien-tuc-cropped-1798081302863.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"DT","src":"Dân Trí Thế Giới"}},{"id":"vn_world-41-t-acirc-n-th-t-ng-israel-c-nh-b-aacute-o","i":41,"title":"T&acirc;n Thủ tướng Israel cảnh b&aacute;o Iran sau khi gặp Tổng thống Trump","link":"https://thanhnien.vn/tan-thu-tuong-israel-canh-bao-iran-sau-khi-gap-tong-thong-trump-18526122409143388.htm","summary":"T&acirc;n Thủ tướng Israel Gadi Eisenkot ng&agrave;y 23.12 cảnh b&aacute;o Israel sẽ c&oacute; phản ứng mạnh mẽ trước bất kỳ cuộc tấn c&ocirc;ng bằng vũ kh&iacute; phi quy ước n&agrave;o từ ph&iacute;a Iran, theo AFP.","source":"Thanh Niên Thế Giới","time":"8 giờ trước","thumbnail":"https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/24/thu-tuong-gadi-eisenkot-va-tong-thong-trump-17980771363341769686016-18-0-1268-2000-crop-179807772468095716843.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TN","src":"Thanh Niên Thế Giới"}},{"id":"vn_world-42-tin-qu-c-t-ng-agrave-y-24-12-ocirc-ng-ei","i":42,"title":"Tin quốc tế ng&agrave;y 24.12: &ocirc;ng Eisenkot nhất tr&iacute; với &ocirc;ng Trump về lằn ranh đỏ Iran?","link":"https://thanhnien.vn/tin-quoc-te-ngay-2412-ong-eisenkot-nhat-tri-voi-ong-trump-ve-lan-ranh-do-iran-185261224064602507.htm","summary":"Tin quốc tế ng&agrave;y 24.12 gồm những th&ocirc;ng tin nổi bật như ph&aacute;t biểu mới của Thủ tướng Israel về cuộc gặp với Tổng thống Mỹ Donald Trump, &ocirc;ng Trump cảnh b&aacute;o về dự luật kiểm so&aacute;t xuất khẩu chip, b&atilde;o tuyết tại Mỹ.","source":"Thanh Niên Thế Giới","time":"10 giờ trước","thumbnail":"https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/23/2026-12-23t003334z532220611hp1emcm1tmh0srtrmadp3usa-trump-17980694354741662070207-256-0-1856-2560-crop-17980694909111256177763.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TN","src":"Thanh Niên Thế Giới"}},{"id":"vn_world-43-h-s-m-h-l-m-c-l-ng-cao-ng-t-ng-ng-t-i-nv","i":43,"title":"Hồ sơ Mỹ hé lộ mức lương cao ngất ngưởng tại Nvidia","link":"https://znews.vn/ho-so-my-he-lo-muc-luong-cao-ngat-nguong-tai-nvidia-post1705504.html","summary":"Hồ sơ liên bang mới công bố cho thấy Nvidia trả lương cơ bản lên tới 661.250 USD/năm cho một số vị trí cấp cao, trong khi nhà nghiên cứu có thể nhận hơn 400.000 USD.","source":"Zing Thế Giới","time":"10 giờ trước","thumbnail":"https://photo.znews.vn/w660/Uploaded/gtntnn/2026_12_23/DPA.jpg","hot":false,"ph":{"c1":"#123a4d","c2":"#1e6f8c","ini":"ZT","src":"Zing Thế Giới"}},{"id":"vn_world-44-nh-ng-di-n-bi-n-m-i-xung-quanh-nh-agrave","i":44,"title":"Những diễn biến mới xung quanh Nh&agrave; Trắng","link":"https://thanhnien.vn/nhung-dien-bien-moi-xung-quanh-nha-trang-185261223200234543.htm","summary":"Reuters h&ocirc;m qua (23.12) đưa tin Tổng thống Mỹ Donald Trump cho biết đ&atilde; bổ nhiệm &ocirc;ng Jarrod Agen, Gi&aacute;m đốc điều h&agrave;nh Hội đồng Ưu thế năng lượng quốc gia, l&agrave;m gi&aacute;m đốc truyền th&ocirc;ng Nh&agrave; Trắng. &quot;T&ocirc;i vui mừng th...","source":"Thanh Niên Thế Giới","time":"12 giờ trước","thumbnail":"https://images2.thanhnien.vn/zoom/600_315/528068263637045248/2026/12/23/23b-online-17980307532651801832056-11-0-651-1024-crop-17980307720841781057798.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TN","src":"Thanh Niên Thế Giới"}}]},{"key":"vn_weird","name":"🤩 Điều Hay & Lạ","short":"Hay & Lạ","emoji":"🤩","accent":"#fbbf24","articles":[{"id":"vn_weird-45-6-ng-y-ph-t-3-460-t-i-x-c-c-n-tp-hcm-vin","i":45,"title":"6 ngày phạt 3.460 tài xế có cồn ở TP.HCM: Vin cớ 'nhà gần, chưa say', nhận ngay biên bản","link":"https://tuoitre.vn/6-ngay-phat-3460-tai-xe-co-con-o-tphcm-vin-co-nha-gan-chua-say-nhan-ngay-bien-ban-100261222204715121.htm","summary":"Nghĩ nhà gần, uống chưa say, vẫn đủ tỉnh táo để chạy xe hoặc nhiều lần nhậu xong tự lái về nhà mà chưa gặp sự cố,… là những suy nghĩ chủ quan khiến nhiều người tiếp tục vi phạm nồng độ cồn, bất chấp nguy cơ tai nạn và mức xử phạt nghiêm khắc.","source":"Tuổi Trẻ","time":"1 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/nong-do-1798080983002891525854-45-115-1115-1827-crop-1798081033359319102226.jpeg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_weird-46-t-ng-th-ng-trump-k-o-lu-t-n-ng-nghi-p-m","i":46,"title":"Tổng thống Trump ký đạo luật nông nghiệp mới đầu tiên kể từ năm 2018","link":"https://tuoitre.vn/tong-thong-trump-ky-dao-luat-nong-nghiep-moi-dau-tien-ke-tu-nam-2018-100261224081316268.htm","summary":"Đạo luật trị giá 1.400 tỉ USD sẽ mang lại sự ổn định về chính sách cho nông dân Mỹ sau nhiều năm chật vật.","source":"Tuổi Trẻ","time":"2 giờ trước","thumbnail":"https://cdn2.tuoitre.vn/thumb_w/1200/471584752817336320/2026/12/24/afp202612232311439353v1highrespresidenttrumpholdsmadeinamericagrowninameri-1798073668325551753236-58-0-1658-2560-crop-17980737982501971074875.jpg","hot":false,"ph":{"c1":"#4a2731","c2":"#a04a58","ini":"TT","src":"Tuổi Trẻ"}},{"id":"vn_weird-47-apple-d-n-ng-d-n-mi-ng-b-o-v-l-n-m-n-h-n","i":47,"title":"Apple dặn đừng dán miếng bảo vệ lên màn hình trong của iPhone Duo","link":"https://tinhte.vn/thread/apple-dan-dung-dan-mieng-bao-ve-len-man-hinh-trong-cua-iphone-duo.4203616/","summary":"Apple vừa đăng tài liệu hướng dẫn cách giữ gìn iPhone Duo và trong đó có một lời dặn khá rõ ràng là đừng dán miếng bảo vệ hay tấm film lên màn hình bên trong. Lý do Apple đưa ra là miếng dán làm...","source":"Tinh Tế","time":"7 giờ trước","thumbnail":"https://photo2.tinhte.vn/data/attachment-files/2026/12/9165743_cover-iphone-duo-hai-mau-star-white-night-sky.jpg","hot":false,"ph":{"c1":"#2b3a67","c2":"#4a5fc1","ini":"TT","src":"Tinh Tế"}},{"id":"vn_weird-48-m-y-d-v-t-ch-t-t-i-ghi-nh-n-t-n-hi-u-b-n","i":48,"title":"Máy dò vật chất tối ghi nhận tín hiệu bí ẩn chưa thể giải thích","link":"https://genk.vn/may-do-vat-chat-toi-ghi-nhan-tin-hieu-bi-an-chua-the-giai-thich-165261223144209151.chn","summary":"Một tia sáng bất thường mang năng lượng 248 keV xuất hiện trong thí nghiệm dưới lòng đất tại Mỹ. Hơn 3 năm sau, các nhà khoa học vẫn chưa xác định được nguyên nhân.","source":"GenK","time":"5 phút trước","thumbnail":"https://genk.mediacdn.vn/zoom/700_438/139269124445442048/2026/12/23/photo-1798011678235-17980116804721202634058-0-15-1125-1815-crop-1798011706726578028500.jpeg","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}},{"id":"vn_weird-49-x-i-th-paper-launcher-m-n-h-nh-home-nh-t","i":49,"title":"Xài thử Paper Launcher: màn hình Home như tờ giấy, gợi nhớ Windows Phone, mời anh em trải nghiệm thử","link":"https://tinhte.vn/thread/xai-thu-paper-launcher-man-hinh-home-nhu-to-giay-goi-nho-windows-phone-moi-anh-em-trai-nghiem-thu.4203477/","summary":"Paper Launcher là launcher mình đang dùng trên chiếc Samsung Galaxy Z Fold8 Ultra và chỉ cần nhìn vào giao diện màn hình Home thì anh em sẽ thấy nó gợi nhớ tới hệ điều hành Windows Phone ngày xưa....","source":"Tinh Tế","time":"7 giờ trước","thumbnail":"https://photo2.tinhte.vn/data/attachment-files/2026/12/9165417_cover-paper-launcher-v6.jpg","hot":false,"ph":{"c1":"#2b3a67","c2":"#4a5fc1","ini":"TT","src":"Tinh Tế"}},{"id":"vn_weird-50-chi-c-m-y-t-nh-ng-mua-h-n-c-macbook-pro","i":50,"title":"Chiếc máy tính đáng mua hơn cả MacBook Pro","link":"https://genk.vn/chiec-may-tinh-dang-mua-hon-ca-macbook-pro-165261224021821255.chn","summary":"Với giá bán khoảng 33,5 triệu đồng, MacBook Air M5 13 inch sở hữu chip M5, RAM 16GB, SSD 512GB và thời lượng pin công bố lên tới 18 giờ. Đây là lựa chọn đáng cân nhắc hơn MacBook Pro đối với phần lớn người dùng không cần xử lý những tác vụ chuyên nghiệp nặng.","source":"GenK","time":"28 phút trước","thumbnail":"https://genk.mediacdn.vn/139269124445442048/2026/12/23/mba15m4case05-1798053345844-17980533460901775349572.jpeg","hot":false,"ph":{"c1":"#3d2438","c2":"#8a4a6d","ini":"GE","src":"GenK"}}]}];
+const WEATHER = {"ok": true, "city": "TP. Hồ Chí Minh", "temp": 33, "feels": 38, "temp_max": 35, "temp_min": 25, "humidity": 53, "wind": 5, "desc": "Trời quang", "emoji": "☀️", "rain_prob": 20, "rain_mm": 0.1, "will_rain": false, "tips": [["🌡️", "Nóng, uống nhiều nước & đội nón khi ra ngoài"]]};
+const ARCHIVE = [{"date":"2026-12-24","label":"Thứ Năm, 24/12/2026","total":50},{"date":"2026-12-23","label":"Thứ Tư, 23/12/2026","total":50},{"date":"2026-12-22","label":"Thứ Ba, 22/12/2026","total":50},{"date":"2026-12-21","label":"Thứ Hai, 21/12/2026","total":50},{"date":"2026-12-20","label":"Chủ Nhật, 20/12/2026","total":50},{"date":"2026-12-19","label":"Thứ Bảy, 19/12/2026","total":50},{"date":"2026-12-18","label":"Thứ Sáu, 18/12/2026","total":50},{"date":"2026-12-17","label":"Thứ Năm, 17/12/2026","total":50},{"date":"2026-12-16","label":"Thứ Tư, 16/12/2026","total":50},{"date":"2026-12-14","label":"Thứ Hai, 14/12/2026","total":50},{"date":"2026-12-13","label":"Chủ Nhật, 13/12/2026","total":50},{"date":"2026-12-12","label":"Thứ Bảy, 12/12/2026","total":48},{"date":"2026-12-11","label":"Thứ Sáu, 11/12/2026","total":50},{"date":"2026-12-10","label":"Thứ Năm, 10/12/2026","total":50},{"date":"2026-12-09","label":"Thứ Tư, 09/12/2026","total":50},{"date":"2026-12-08","label":"Thứ Ba, 08/12/2026","total":50},{"date":"2026-12-07","label":"Thứ Hai, 07/12/2026","total":50},{"date":"2026-12-06","label":"Chủ Nhật, 06/12/2026","total":48},{"date":"2026-12-05","label":"Thứ Bảy, 05/12/2026","total":48},{"date":"2026-12-04","label":"Thứ Sáu, 04/12/2026","total":50},{"date":"2026-12-03","label":"Thứ Năm, 03/12/2026","total":50},{"date":"2026-12-01","label":"Thứ Ba, 01/12/2026","total":50},{"date":"2026-11-30","label":"Thứ Hai, 30/11/2026","total":50},{"date":"2026-11-29","label":"Chủ Nhật, 29/11/2026","total":50},{"date":"2026-11-28","label":"Thứ Bảy, 28/11/2026","total":50},{"date":"2026-11-27","label":"Thứ Sáu, 27/11/2026","total":50},{"date":"2026-11-26","label":"Thứ Năm, 26/11/2026","total":50},{"date":"2026-11-25","label":"Thứ Tư, 25/11/2026","total":50},{"date":"2026-11-24","label":"Thứ Ba, 24/11/2026","total":49},{"date":"2026-11-23","label":"Thứ Hai, 23/11/2026","total":50},{"date":"2026-11-22","label":"Chủ Nhật, 22/11/2026","total":50},{"date":"2026-11-21","label":"Thứ Bảy, 21/11/2026","total":50},{"date":"2026-11-20","label":"Thứ Sáu, 20/11/2026","total":50},{"date":"2026-11-19","label":"Thứ Năm, 19/11/2026","total":50},{"date":"2026-11-18","label":"Thứ Tư, 18/11/2026","total":50},{"date":"2026-11-17","label":"Thứ Ba, 17/11/2026","total":50},{"date":"2026-11-16","label":"Thứ Hai, 16/11/2026","total":50},{"date":"2026-11-15","label":"Chủ Nhật, 15/11/2026","total":50},{"date":"2026-11-14","label":"Thứ Bảy, 14/11/2026","total":50},{"date":"2026-11-13","label":"Thứ Sáu, 13/11/2026","total":50},{"date":"2026-11-12","label":"Thứ Năm, 12/11/2026","total":50},{"date":"2026-11-11","label":"Thứ Tư, 11/11/2026","total":50},{"date":"2026-11-10","label":"Thứ Ba, 10/11/2026","total":50},{"date":"2026-11-09","label":"Thứ Hai, 09/11/2026","total":48},{"date":"2026-11-08","label":"Chủ Nhật, 08/11/2026","total":50},{"date":"2026-11-07","label":"Thứ Bảy, 07/11/2026","total":47},{"date":"2026-11-06","label":"Thứ Sáu, 06/11/2026","total":49},{"date":"2026-11-05","label":"Thứ Năm, 05/11/2026","total":49},{"date":"2026-11-04","label":"Thứ Tư, 04/11/2026","total":48},{"date":"2026-11-03","label":"Thứ Ba, 03/11/2026","total":49},{"date":"2026-11-02","label":"Thứ Hai, 02/11/2026","total":50},{"date":"2026-11-01","label":"Chủ Nhật, 01/11/2026","total":49},{"date":"2026-10-31","label":"Thứ Bảy, 31/10/2026","total":50},{"date":"2026-10-30","label":"Thứ Sáu, 30/10/2026","total":50},{"date":"2026-10-29","label":"Thứ Năm, 29/10/2026","total":46},{"date":"2026-10-28","label":"Thứ Tư, 28/10/2026","total":50},{"date":"2026-10-27","label":"Thứ Ba, 27/10/2026","total":48},{"date":"2026-10-26","label":"Thứ Hai, 26/10/2026","total":50},{"date":"2026-10-25","label":"Chủ Nhật, 25/10/2026","total":50},{"date":"2026-10-24","label":"Thứ Bảy, 24/10/2026","total":50}];
+const BASE = "../";
+
+const el = (s,r)=> (r||document).querySelector(s);
+const els = (s,r)=> [...(r||document).querySelectorAll(s)];
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c =>
+  ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+let state = { cat:"all", q:"", savedOnly:false, quick:false };
+const store = {
+  get(k,d){ try{ return JSON.parse(localStorage.getItem(k)) ?? d }catch(e){ return d } },
+  set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)) }catch(e){} }
+};
+let marks = new Set(store.get("bn_marks",[]));
+
+function toast(msg){
+  const t = el("#toast"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(t._x); t._x = setTimeout(()=>t.classList.remove("on"), 1900);
+}
+
+/* ── Giao diện sáng/tối ─────────────────────────────────── */
+(function(){
+  const saved = store.get("bn_theme", null);
+  const sys = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  document.documentElement.dataset.theme = saved || sys;
+})();
+el("#theme").onclick = () => {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  store.set("bn_theme", next);
+  el("#theme").textContent = next === "dark" ? "🌙" : "☀️";
+};
+el("#theme").textContent = document.documentElement.dataset.theme === "dark" ? "🌙" : "☀️";
+
+/* ── Thời tiết ──────────────────────────────────────────── */
+if (WEATHER && WEATHER.ok) {
+  el("#weather").innerHTML =
+    '<div class="weather"><div><div style="font-weight:700;font-size:15px">'+esc(WEATHER.city)+
+    '</div><div style="font-size:12.5px;color:var(--faint)">'+esc(WEATHER.desc)+
+    ' · Cảm giác '+esc(WEATHER.feels_like)+'° · Mưa '+esc(WEATHER.rain_prob)+'%</div></div>'+
+    '<div class="wtemp">'+esc(WEATHER.temp)+'°</div>'+
+    '<div class="wtips">'+(WEATHER.tips||[]).map(t=>'<span>'+esc(t)+'</span>').join("")+'</div></div>';
+}
+
+/* ── Chip lọc ───────────────────────────────────────────── */
+function buildChips(){
+  const c = el("#chips");
+  const all = '<button class="chip" data-cat="all" aria-pressed="true">🗞 Tất cả</button>';
+  c.innerHTML = all + DATA.map(s =>
+    '<button class="chip" data-cat="'+esc(s.key)+'" aria-pressed="false" style="--c:'+esc(s.accent)+'">'+
+    s.emoji+" "+esc(s.short)+'</button>').join("");
+  els(".chip", c).forEach(b => b.onclick = () => {
+    state.cat = b.dataset.cat;
+    els(".chip", c).forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    render();
+  });
+}
+
+/* ── Ô ảnh ──────────────────────────────────────────────── */
+function thumbHTML(a){
+  if (a.thumbnail) {
+    return '<img src="'+esc(a.thumbnail)+'" alt="" loading="lazy" decoding="async" '+
+           'onerror="this.parentNode.innerHTML=window.__ph(this.dataset.i)" data-i="'+a.i+'">';
+  }
+  return window.__ph(a.i);
+}
+window.__PH = {};
+window.__ph = i => {
+  const p = window.__PH[i] || {c1:"#2b3a67",c2:"#4a5fc1",ini:"TT",src:""};
+  return '<div class="ph" style="background:linear-gradient(135deg,'+p.c1+','+p.c2+')">'+
+         '<div><b>'+esc(p.ini)+'</b><span>'+esc(p.src)+'</span></div></div>';
+};
+
+/* ── Thẻ tin ────────────────────────────────────────────── */
+function cardHTML(a, accent){
+  const on = marks.has(a.id);
+  return '<article class="card" style="--c:'+esc(accent)+'" data-id="'+esc(a.id)+'">'+
+    '<a class="thumb" href="'+esc(a.link)+'" target="_blank" rel="noopener">'+thumbHTML(a)+
+      (a.hot ? '<span class="badge">HOT</span>' : '')+'</a>'+
+    '<div class="cbody">'+
+      '<a href="'+esc(a.link)+'" target="_blank" rel="noopener"><h4>'+esc(a.title)+'</h4></a>'+
+      (a.summary ? '<div class="sum">'+esc(a.summary)+'</div>' : '')+
+      '<div class="meta"><span>'+esc(a.source)+'</span><span class="dot">·</span><span class="dot">'+esc(a.time)+'</span>'+
+        '<span class="acts">'+
+          '<button class="act mark" aria-pressed="'+on+'" title="Lưu để đọc sau">🔖</button>'+
+          '<button class="act tts" title="Nghe đọc">🔊</button>'+
+          '<button class="act share" title="Chia sẻ">↗</button>'+
+        '</span>'+
+      '</div>'+
+    '</div></article>';
+}
+
+/* ── Điểm tin 60 giây ───────────────────────────────────── */
+function buildDigest(){
+  const picks = [];
+  DATA.forEach(s => s.articles.slice(0,2).forEach(a => picks.push([a, s])));
+  const top = picks.slice(0, 8);
+  el("#digest").innerHTML =
+    '<h3>⚡ ĐIỂM TIN 60 GIÂY</h3><p>Bận thì đọc đúng phần này là đủ nắm ngày hôm nay</p>'+
+    '<div class="dlist">'+ top.map(([a,s],i) =>
+      '<div class="ditem" style="--c:'+esc(s.accent)+'"><span class="dnum">'+(i+1)+'</span>'+
+      '<div><a href="'+esc(a.link)+'" target="_blank" rel="noopener"><div class="t">'+esc(a.title)+'</div></a>'+
+      '<div class="s">'+s.emoji+" "+esc(a.source)+'</div></div></div>').join("")+
+    '</div>'+
+    '<button class="stat" id="readall" style="margin-top:14px">🔊 Nghe toàn bộ điểm tin</button>';
+  el("#readall").onclick = () => speak(top.map(([a]) => a.title).join(". "), el("#readall"));
+}
+
+/* ── Render chính ───────────────────────────────────────── */
+function match(a){
+  if (state.savedOnly && !marks.has(a.id)) return false;
+  if (!state.q) return true;
+  const q = state.q.toLowerCase();
+  return (a.title+" "+(a.summary||"")+" "+a.source).toLowerCase().includes(q);
+}
+function render(){
+  let shown = 0;
+  const out = DATA.filter(s => state.cat === "all" || s.key === state.cat).map(s => {
+    const list = s.articles.filter(match);
+    if (!list.length) return "";
+    shown += list.length;
+    return '<section class="secthead" style="--c:'+esc(s.accent)+'">'+
+             '<span class="bar"></span><h3>'+s.emoji+" "+esc(s.name)+'</h3>'+
+             '<span class="n">'+list.length+' tin</span></section>'+
+           '<div class="grid">'+list.map(a => cardHTML(a, s.accent)).join("")+'</div>';
+  }).join("");
+  el("#sections").innerHTML = out;
+  el("#empty").hidden = shown > 0;
+  wireCards();
+}
+
+function wireCards(){
+  els(".card").forEach(card => {
+    const id = card.dataset.id;
+    const a = INDEX[id];
+    el(".mark", card).onclick = e => {
+      e.preventDefault();
+      marks.has(id) ? marks.delete(id) : marks.add(id);
+      store.set("bn_marks", [...marks]);
+      e.currentTarget.setAttribute("aria-pressed", String(marks.has(id)));
+      toast(marks.has(id) ? "Đã lưu tin" : "Đã bỏ lưu");
+    };
+    el(".share", card).onclick = async e => {
+      e.preventDefault();
+      const payload = { title: a.title, url: a.link };
+      if (navigator.share) { try { await navigator.share(payload) } catch(_){} }
+      else { try { await navigator.clipboard.writeText(a.link); toast("Đã copy link") } catch(_){ toast("Không copy được") } }
+    };
+    el(".tts", card).onclick = e => {
+      e.preventDefault();
+      speak(a.title + ". " + (a.summary || ""), e.currentTarget);
+    };
+  });
+}
+
+/* ── Đọc to ─────────────────────────────────────────────── */
+let speakingBtn = null;
+function speak(text, btn){
+  if (!("speechSynthesis" in window)) { toast("Trình duyệt không hỗ trợ đọc to"); return }
+  if (speechSynthesis.speaking) {
+    speechSynthesis.cancel();
+    if (speakingBtn) speakingBtn.classList.remove("speaking");
+    if (speakingBtn === btn) { speakingBtn = null; return }
+  }
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "vi-VN"; u.rate = 1.02;
+  u.onend = () => { btn.classList.remove("speaking"); speakingBtn = null };
+  btn.classList.add("speaking"); speakingBtn = btn;
+  speechSynthesis.speak(u);
+}
+
+/* ── Điều khiển ─────────────────────────────────────────── */
+let deb;
+el("#q").oninput = e => { clearTimeout(deb); deb = setTimeout(() => { state.q = e.target.value.trim(); render() }, 160) };
+el("#quick").onclick = e => {
+  state.quick = !state.quick;
+  document.body.classList.toggle("quick", state.quick);
+  e.currentTarget.setAttribute("aria-pressed", String(state.quick));
+};
+el("#saved").onclick = e => {
+  state.savedOnly = !state.savedOnly;
+  e.currentTarget.setAttribute("aria-pressed", String(state.savedOnly));
+  if (state.savedOnly && !marks.size) toast("Chưa lưu tin nào — bấm 🔖 trên thẻ tin");
+  render();
+};
+el("#arch").onclick = () => {
+  el("#days").innerHTML = ARCHIVE.length
+    ? ARCHIVE.map(d => '<a class="dayrow" href="'+BASE+'d/'+esc(d.date)+'.html"><span>'+
+        esc(d.label)+'</span><em>'+d.total+' tin</em></a>').join("")
+    : '<div style="color:var(--faint);font-size:13px">Chưa có bản lưu trữ nào.</div>';
+  el("#drawer").setAttribute("open","");
+};
+els("[data-close]").forEach(x => x.onclick = () => el("#drawer").removeAttribute("open"));
+addEventListener("keydown", e => {
+  if (e.key === "Escape") el("#drawer").removeAttribute("open");
+  if (e.key === "/" && document.activeElement !== el("#q")) { e.preventDefault(); el("#q").focus() }
+});
+
+/* ── Khởi động ──────────────────────────────────────────── */
+const INDEX = {};
+DATA.forEach(s => s.articles.forEach(a => {
+  INDEX[a.id] = a;
+  window.__PH[a.i] = a.ph;
+}));
+buildChips(); buildDigest(); render();
+
+if ("serviceWorker" in navigator) {
+  addEventListener("load", () => navigator.serviceWorker.register(BASE + "sw.js").catch(()=>{}));
+}
+</script>
+</body>
+</html>
